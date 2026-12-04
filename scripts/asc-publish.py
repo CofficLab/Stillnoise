@@ -98,6 +98,13 @@ def der_to_raw(der: bytes) -> bytes:
     return r.lstrip(b"\x00").rjust(32, b"\x00") + s.lstrip(b"\x00").rjust(32, b"\x00")
 
 
+class ASCError(Exception):
+    def __init__(self, status: int, method: str, path: str, detail: str) -> None:
+        super().__init__("HTTP %s %s %s\n%s" % (status, method, path, detail))
+        self.status = status
+        self.detail = detail
+
+
 class ASC:
     def __init__(self) -> None:
         self.key_id = os.environ["ASC_KEY_ID"]
@@ -158,7 +165,7 @@ class ASC:
                 return json.loads(payload) if payload else {}
         except urllib.error.HTTPError as error:
             detail = error.read().decode()[:4000]
-            raise SystemExit("HTTP %s %s %s\n%s" % (error.code, method, path, detail))
+            raise ASCError(error.code, method, path, detail)
 
     def get(self, path: str, params: dict | None = None) -> dict:
         return self.request("GET", path, params=params)
@@ -503,6 +510,60 @@ def ensure_review_detail(asc: ASC, version_id: str) -> None:
     log("审核联系方式已写入")
 
 
+def upload_build(asc: ASC, app_id: str, pkg: pathlib.Path, short_version: str, build_version: str) -> None:
+    payload = pkg.read_bytes()
+    upload = asc.post("/v1/buildUploads", {
+        "data": {
+            "type": "buildUploads",
+            "attributes": {
+                "cfBundleShortVersionString": short_version,
+                "cfBundleVersion": build_version,
+                "platform": PLATFORM,
+            },
+            "relationships": {"app": relationship("apps", app_id)},
+        }
+    })["data"]
+    upload_file = asc.post("/v1/buildUploadFiles", {
+        "data": {
+            "type": "buildUploadFiles",
+            "attributes": {
+                "assetType": "ASSET",
+                "fileName": pkg.name,
+                "fileSize": len(payload),
+                "uti": "com.apple.pkg",
+            },
+            "relationships": {"buildUpload": relationship("buildUploads", upload["id"])},
+        }
+    })["data"]
+    for operation in upload_file["attributes"]["uploadOperations"]:
+        chunk = payload[operation["offset"]:operation["offset"] + operation["length"]]
+        asc.upload(operation["url"], operation["method"], operation.get("requestHeaders", []), chunk)
+    checksum = hashlib.md5(payload).hexdigest()
+    asc.patch("/v1/buildUploadFiles/%s" % upload_file["id"], {
+        "data": {
+            "type": "buildUploadFiles",
+            "id": upload_file["id"],
+            "attributes": {
+                "uploaded": True,
+                "sourceFileChecksums": {
+                    "file": {"hash": checksum, "algorithm": "MD5"},
+                    "composite": {"hash": checksum, "algorithm": "MD5"},
+                },
+            },
+        }
+    })
+    log("已上传 %s（%.1f MB），等待 Apple 处理…" % (pkg.name, len(payload) / 1024 / 1024))
+    for _ in range(180):
+        state = asc.get("/v1/buildUploads/%s" % upload["id"])["data"]["attributes"]["state"]
+        if state.get("state") == "COMPLETE":
+            log("构建处理完成")
+            return
+        if state.get("state") == "FAILED":
+            raise SystemExit("构建处理失败：%s" % json.dumps(state, ensure_ascii=False))
+        time.sleep(20)
+    raise SystemExit("构建处理超时，稍后重新运行脚本以绑定构建")
+
+
 def bind_build(asc: ASC, app_id: str, version_id: str) -> str | None:
     builds = asc.get("/v1/apps/%s/builds" % app_id, {
         "sort": "-uploadedDate",
@@ -519,34 +580,50 @@ def bind_build(asc: ASC, app_id: str, version_id: str) -> str | None:
     return build["id"]
 
 
+def ensure_category(asc: ASC, info_id: str, category_id: str) -> None:
+    asc.patch("/v1/appInfos/%s" % info_id, {
+        "data": {
+            "type": "appInfos",
+            "id": info_id,
+            "relationships": {"primaryCategory": relationship("appCategories", category_id)},
+        }
+    })
+    log("主分类已设为 %s" % category_id)
+
+
+def ensure_content_rights(asc: ASC, app_id: str) -> None:
+    asc.patch("/v1/apps/%s" % app_id, {
+        "data": {
+            "type": "apps",
+            "id": app_id,
+            "attributes": {"contentRightsDeclaration": "DOES_NOT_USE_THIRD_PARTY_CONTENT"},
+        }
+    })
+    log("内容版权声明已设为不使用第三方内容")
+
+
 def ensure_review_submission(asc: ASC, app_id: str, version_id: str) -> str:
-    submissions = asc.get("/v1/apps/%s/reviewSubmissions" % app_id, {
-        "filter[platform]": PLATFORM,
-        "filter[state]": "READY_FOR_REVIEW",
-        "limit": 10,
-    }).get("data", [])
-    if submissions:
-        submission = submissions[0]
-    else:
-        submission = asc.post("/v1/reviewSubmissions", {
-            "data": {
-                "type": "reviewSubmissions",
-                "attributes": {"platform": PLATFORM},
-                "relationships": {"app": relationship("apps", app_id)},
-            }
-        })["data"]
-    items = asc.paginate("/v1/reviewSubmissions/%s/items" % submission["id"])
-    if not any(item.get("relationships", {}).get("appStoreVersion", {}).get("data", {}).get("id") == version_id
+    for submission in asc.paginate("/v1/apps/%s/reviewSubmissions" % app_id, {"filter[platform]": PLATFORM}):
+        items = asc.paginate("/v1/reviewSubmissions/%s/items" % submission["id"])
+        if any(item.get("relationships", {}).get("appStoreVersion", {}).get("data", {}).get("id") == version_id
                for item in items):
-        asc.post("/v1/reviewSubmissionItems", {
-            "data": {
-                "type": "reviewSubmissionItems",
-                "relationships": {
-                    "reviewSubmission": relationship("reviewSubmissions", submission["id"]),
-                    "appStoreVersion": relationship("appStoreVersions", version_id),
-                },
-            }
-        })
+            return submission["id"]
+    submission = asc.post("/v1/reviewSubmissions", {
+        "data": {
+            "type": "reviewSubmissions",
+            "attributes": {"platform": PLATFORM},
+            "relationships": {"app": relationship("apps", app_id)},
+        }
+    })["data"]
+    asc.post("/v1/reviewSubmissionItems", {
+        "data": {
+            "type": "reviewSubmissionItems",
+            "relationships": {
+                "reviewSubmission": relationship("reviewSubmissions", submission["id"]),
+                "appStoreVersion": relationship("appStoreVersions", version_id),
+            },
+        }
+    })
     return submission["id"]
 
 
@@ -555,35 +632,50 @@ def main() -> int:
     parser.add_argument("--bundle-id", default="com.coffic.stillnoise")
     parser.add_argument("--app-id", default=os.environ.get("ASC_APP_ID"))
     parser.add_argument("--version", default="1.0")
+    parser.add_argument("--pkg", help="要上传的 App Store .pkg；提供后先上传构建再绑定")
+    parser.add_argument("--build-version", default="1")
     parser.add_argument("--skip-screenshots", action="store_true")
     parser.add_argument("--skip-price", action="store_true")
     parser.add_argument("--skip-availability", action="store_true")
+    parser.add_argument("--category", default="HEALTH_AND_FITNESS")
     args = parser.parse_args()
 
     meta = json.loads(METADATA.read_text(encoding="utf-8"))
     asc = ASC()
 
-    ensure_bundle_id(asc, args.bundle_id)
-    app = find_app(asc, args.bundle_id, args.app_id)
-    app_id = app["id"]
-    log("App：%s（%s）" % (app["attributes"].get("name"), app_id))
+    try:
+        ensure_bundle_id(asc, args.bundle_id)
+        app = find_app(asc, args.bundle_id, args.app_id)
+        app_id = app["id"]
+        log("App：%s（%s）" % (app["attributes"].get("name"), app_id))
 
-    version = ensure_version(asc, app_id, args.version, meta["copyright"])
-    version_id = version["id"]
-    info_id = app_info_id(asc, app_id)
+        version = ensure_version(asc, app_id, args.version, meta["copyright"])
+        version_id = version["id"]
+        info_id = app_info_id(asc, app_id)
 
-    ensure_info_localizations(asc, info_id, meta)
-    localization_ids = ensure_version_localizations(asc, version_id, meta)
-    if not args.skip_screenshots:
-        ensure_screenshots(asc, localization_ids)
-    if not args.skip_price:
-        ensure_price(asc, app_id)
-    if not args.skip_availability:
-        ensure_availability(asc, app_id)
-    ensure_age_rating(asc, info_id)
-    ensure_review_detail(asc, version_id)
-    bind_build(asc, app_id, version_id)
-    submission_id = ensure_review_submission(asc, app_id, version_id)
+        ensure_category(asc, info_id, args.category)
+        ensure_content_rights(asc, app_id)
+        ensure_info_localizations(asc, info_id, meta)
+        localization_ids = ensure_version_localizations(asc, version_id, meta)
+        if not args.skip_screenshots:
+            ensure_screenshots(asc, localization_ids)
+        if not args.skip_price:
+            ensure_price(asc, app_id)
+        if not args.skip_availability:
+            ensure_availability(asc, app_id)
+        ensure_age_rating(asc, info_id)
+        ensure_review_detail(asc, version_id)
+        if args.pkg:
+            upload_build(asc, app_id, pathlib.Path(args.pkg).resolve(), args.version, args.build_version)
+        bind_build(asc, app_id, version_id)
+        submission_id = ensure_review_submission(asc, app_id, version_id)
+    except ASCError as error:
+        if "APP_DATA_USAGES_REQUIRED" in error.detail:
+            raise SystemExit(
+                "App 隐私问卷尚未发布。App Privacy 只能在 App Store Connect 网页填写：\n"
+                "  App → App 隐私 → 本 App 不收集数据 → 保存并发布，然后重新运行本脚本。"
+            )
+        raise SystemExit(str(error))
 
     log("")
     log("已到「待提交审核」状态，未提交。")
