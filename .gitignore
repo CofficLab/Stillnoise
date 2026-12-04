@@ -16,3 +16,6 @@ playground.xcworkspace
 .swiftpm/
 .build/
 .DS_Store
+
+# Rendered App Store screenshots (regenerate with scripts/render-screenshots.py)
+marketing/AppStoreScreenshots/

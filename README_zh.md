@@ -21,7 +21,7 @@ Stillnoise 是一款专注的 macOS 白噪音应用：实时生成白、粉、�
 ## 📋 环境要求
 
 - macOS 14.0+
-- Xcode 16.0+
+- Xcode 27.0+（工程使用 Xcode 27 的 `project.xcproj` 格式）
 - Swift 6.0+
 
 ## 🛠 开发
@@ -36,6 +36,8 @@ open Stillnoise.xcodeproj   # 选择 Stillnoise scheme 运行
 - `Packages/PluginWhiteNoise/` — 插件包（噪音引擎、混音界面、关于与说明书视图）
 - `marketing/` — App Store 元数据与图标源文件
 - `scripts/check-localizations.py` — 校验所有字符串目录覆盖 38 种语言
+- `scripts/render-screenshots.py` — 用字符串目录渲染 App Store 截图（产物不入库）
+- `scripts/asc-publish.py` — 把元数据、截图、定价、地区与年龄分级推到 App Store Connect，停在「待提交审核」
 
 ### 测试
 

@@ -21,7 +21,7 @@ Stillnoise is a focused macOS white-noise app: real-time generated white, pink a
 ## 📋 Requirements
 
 - macOS 14.0+
-- Xcode 16.0+
+- Xcode 27.0+ (the project uses the Xcode 27 `project.xcproj` format)
 - Swift 6.0+
 
 ## 🛠 Development
@@ -36,6 +36,8 @@ open Stillnoise.xcodeproj   # select the Stillnoise scheme and run
 - `Packages/PluginWhiteNoise/` — vendored plugin package (noise engine, mixer UI, about and manual views)
 - `marketing/` — App Store metadata and icon sources
 - `scripts/check-localizations.py` — verifies every string catalog covers all 38 languages
+- `scripts/render-screenshots.py` — renders the App Store screenshots from the string catalog (output is not committed)
+- `scripts/asc-publish.py` — pushes metadata, screenshots, pricing, availability and age rating to App Store Connect and stops at "ready to submit"
 
 ### Tests
 
