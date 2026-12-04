@@ -4,9 +4,11 @@ on:
   push:
     branches:
       - main
+      - dev
   pull_request:
     branches:
       - main
+      - dev
 
 permissions:
   contents: read
@@ -17,9 +19,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 验证插件包单元测试
-        working-directory: Packages/PluginWhiteNoise
-        run: swift test
+      - name: 验证各 Swift 包测试
+        run: ./scripts/test-all-packages.sh
 
-      - name: 验证本地化覆盖
+      - name: 验证 App Store 元数据
+        run: python3 scripts/check-metadata.py
+
+      - name: 验证本地化标签
         run: python3 scripts/check-localizations.py
+
+      - name: 验证脚本回归测试
+        run: |
+          bash scripts/tests/test-bump-version.sh
+          bash scripts/tests/test-shell-scripts.sh

@@ -12,7 +12,7 @@ import ProviderRootView
 import SwiftUI
 import WorkbenchRootView
 
-/// Stillnoise 的宿主清单。
+/// Noisecove 的宿主清单。
 ///
 /// 品牌身份、窗口契约、存储与主题全部声明在这里；装配、窗口壳与生命周期
 /// 由共享引擎 `LumiFactory` 解释执行。插件数组保持稳定顺序、禁止运行时扫描。
@@ -44,7 +44,7 @@ enum StillnoiseManifest {
     static var manifest: HostManifest {
         HostManifest(
             identity: HostIdentity(
-                appName: "Stillnoise",
+                appName: "Noisecove",
                 loggerSubsystem: "com.coffic.stillnoise.app",
                 mainWindowID: "stillnoise.main",
                 settingsWindowID: "stillnoise.settings",

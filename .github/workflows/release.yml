@@ -1,0 +1,52 @@
+name: Release
+
+on:
+  workflow_run:
+    workflows:
+      - "Bump"
+    types:
+      - completed
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出 main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - name: 获取最新标签
+        run: |
+          tag=$(git describe --tags --abbrev=0)
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+          echo "## 🏷️ 版本标签" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Tag**: \`$tag\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 生成更新日志
+        run: |
+          current="$(git rev-parse "$TAG")"
+          previous=$(git describe --tags --abbrev=0 "${current}^" 2>/dev/null || echo "")
+          if [ -z "$previous" ]; then
+            notes="## Release $TAG\n\nInitial release"
+          else
+            notes="## Release $TAG\n\n### Changes since $previous\n"
+            changelog=$(git log "${previous}..${current}" --no-merges --pretty=format:'%s' | sort | uniq | sed 's/^/- /')
+            notes="$notes\n$changelog"
+          fi
+          printf '%b\n' "$notes" > changelog.md
+          echo "### 📋 Release Notes" >> "$GITHUB_STEP_SUMMARY"
+          printf '%b\n' "$notes" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 发布 Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.TAG }}
+          prerelease: false
+          body_path: changelog.md

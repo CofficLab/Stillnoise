@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """校验仓库内所有 String Catalog 的语言覆盖完整。
 
-Stillnoise 承诺 38 种界面语言。每条文案必须同时提供全部语言标签，
+Noisecove 承诺 38 种界面语言。每条文案必须同时提供全部语言标签，
 缺失任何一种都会让对应地区的用户看到英文回退。
 
 用法：python3 scripts/check-localizations.py [根目录]

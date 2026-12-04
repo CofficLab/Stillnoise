@@ -9,7 +9,7 @@ import SwiftUI
 import Testing
 @testable import PluginWhiteNoise
 
-/// WhiteNoisePlugin 的基础验证（Stillnoise 独立宿主形态）。
+/// WhiteNoisePlugin 的基础验证（Noisecove 独立宿主形态）。
 @Suite("WhiteNoisePlugin")
 @MainActor
 struct PluginWhiteNoiseTests {
