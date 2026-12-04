@@ -1,0 +1,281 @@
+{
+  "supportUrl": "https://coffic.cn/",
+  "marketingUrl": "https://coffic.cn/",
+  "privacyPolicyUrl": "https://coffic.cn/privacy",
+  "copyright": "© 2026-present Yueyi Network",
+  "locales": {
+    "ar-SA": {
+      "name": "Stillnoise",
+      "subtitle": "ضوضاء بيضاء للتركيز والنوم",
+      "keywords": "ضوضاء بيضاء,ضوضاء وردية,ضوضاء بنية,نوم,تركيز,استرخاء,صوت محيطي,مؤقت,دراسة,هدوء",
+      "promotionalText": "ضوضاء بيضاء ووردية وبنية تُنشأ في الوقت الفعلي — بلا ملفات صوتية وبلا حلقات وبلا وصلات. امزج ثلاث قنوات، واضبط مؤقت النوم، ودع موسيقاك تستمر.",
+      "description": "يُنشئ Stillnoise ضوضاء بيضاء ووردية وبنية في الوقت الفعلي — لا توجد ملفات صوتية تتكرر ولا وصلات تُسمع.\n\nالميزات\n• توليف في الوقت الفعلي — تُحسب الضوضاء إطارًا بإطار، فلا تتكرر ولا تنقطع\n• مازج بثلاث قنوات — شغّل الضوضاء البيضاء والوردية والبنية كلًا على حدة وامزجها بمستوى صوت كل قناة\n• مؤقت النوم — يتوقف تلقائيًا بعد 15 أو 30 أو 60 دقيقة مع عدّ تنازلي\n• يعمل مع موسيقاك — يمتزج مع صوت التطبيقات الأخرى دون مقاطعة موسيقاك\n• استعادة بعد تغيير الخرج — يستأنف التشغيل تلقائيًا بعد تغيير الجهاز أو معدل العينات\n• كل شيء محليًا — لا يتم تسجيل أي صوت أو تخزينه أو إرساله\n\nمناسب لـ\n• جلسات التركيز العميق والدراسة\n• الاستغراق في النوم والنوم المتواصل\n• حجب ضجيج الشارع أو المكتب أو الجيران\n\nيتطلب macOS 14.0 أو أحدث."
+    },
+    "ca": {
+      "name": "Stillnoise",
+      "subtitle": "Soroll blanc per a focus i son",
+      "keywords": "soroll blanc,soroll rosa,soroll marró,son,concentració,relaxació,ambient,temporitzador,estudi",
+      "promotionalText": "Soroll blanc, rosa i marró en temps real: sense fitxers d'àudio, sense bucles i sense talls. Barreja tres pistes i posa un temporitzador de son.",
+      "description": "Stillnoise genera soroll blanc, rosa i marró en temps real: no hi ha fitxers d'àudio que es repeteixin ni costures que se sentin.\n\nFUNCIONS\n• Síntesi en temps real: el soroll es calcula fotograma a fotograma, sense repeticions ni talls\n• Mesclador de tres pistes: activa el soroll blanc, rosa i marró per separat i barreja cada pista amb el seu volum\n• Temporitzador de son: s'atura automàticament al cap de 15, 30 o 60 minuts amb compte enrere\n• Conviu amb la teva música: es barreja amb l'àudio d'altres apps sense interrompre la teva reproducció\n• Recuperació després de canviar la sortida: la reproducció es reprèn sola després de canviar de dispositiu o de taxa de mostreig\n• Tot en local: no es registra, emmagatzema ni envia res\n\nIDEAL PER A\n• Sessions de concentració profunda i estudi\n• Adormir-se i dormir tota la nit\n• Enmascarar el soroll del carrer, l'oficina o els veïns\n\nRequereix macOS 14.0 o posterior."
+    },
+    "cs": {
+      "name": "Stillnoise",
+      "subtitle": "Bílý šum pro soustředění",
+      "keywords": "bílý šum,růžový šum,hnědý šum,spánek,soustředění,relaxace,prostředí,časovač,studium,klid",
+      "promotionalText": "Bílý, růžový a hnědý šum v reálném čase — žádné zvukové soubory, žádné smyčky, žádné spoje. Smíchejte tři stopy, nastavte časovač spánku a hudba hraje dál.",
+      "description": "Stillnoise generuje bílý, růžový a hnědý šum v reálném čase — není žádný zvukový soubor, který by se opakoval, ani spoj, který byste slyšeli.\n\nFUNKCE\n• Syntéza v reálném čase — šum se počítá snímek po snímku, takže se neopakuje a nepřerušuje\n• Třístopý mixér — zapínejte bílý, růžový a hnědý šum nezávisle a míchejte je hlasitostí každé stopy\n• Časovač spánku — automaticky zastaví po 15, 30 nebo 60 minutách s odpočtem\n• Hraje spolu s vaší hudbou — míchá se se zvukem ostatních aplikací, aniž by přerušil vaši hudbu\n• Obnova po změně výstupu — přehrávání se samo obnoví po změně zařízení nebo vzorkovací frekvence\n• Vše lokálně — nic se nenahrává, neukládá ani neodesílá\n\nIDEÁLNÍ PRO\n• Hluboké soustředění a studium\n• Usínání a nerušený spánek\n• Překrytí hluku ulice, kanceláře nebo sousedů\n\nVyžaduje macOS 14.0 nebo novější."
+    },
+    "da": {
+      "name": "Stillnoise",
+      "subtitle": "Hvid støj til fokus og søvn",
+      "keywords": "hvid støj,lyserød støj,brun støj,søvn,fokus,afslapning,omgivelse,timer,studier,ro",
+      "promotionalText": "Hvid, lyserød og brun støj i realtid — ingen lydfiler, ingen loops, ingen overgange. Mix tre spor, indstil søvntimer og behold din musik.",
+      "description": "Stillnoise genererer hvid, lyserød og brun støj i realtid — der er ingen lydfiler at loope og ingen overgange at høre.\n\nFUNKTIONER\n• Syntese i realtid — støjen beregnes billede for billede, så den aldrig gentages og aldrig hakker\n• Mixer med tre spor — slå hvid, lyserød og brun støj til og fra uafhængigt, og bland dem med lydstyrken for hvert spor\n• Søvntimer — stopper automatisk efter 15, 30 eller 60 minutter med nedtælling\n• Spiller sammen med din musik — blander sig med andre apps' lyd uden at afbryde din musik\n• Gendannelse efter skift af udgang — afspilningen genoptages automatisk efter skift af enhed eller samplefrekvens\n• Lokalt fra starten — intet optages, gemmes eller sendes\n\nPERFEKT TIL\n• Dyb koncentration og studier\n• At falde i søvn og sove igennem\n• At dække støj fra gaden, kontoret eller naboerne\n\nKræver macOS 14.0 eller nyere."
+    },
+    "de-DE": {
+      "name": "Stillnoise",
+      "subtitle": "Weißes Rauschen für Fokus",
+      "keywords": "weißes rauschen,rosa rauschen,braunes rauschen,schlaf,fokus,entspannung,ambiente,timer,lernen,ruhe",
+      "promotionalText": "Weißes, rosa und braunes Rauschen in Echtzeit – keine Audiodateien, keine Schleifen, keine Nahtstellen. Drei Spuren mischen, Sleep-Timer setzen und Musik weiterhören.",
+      "description": "Stillnoise erzeugt weißes, rosa und braunes Rauschen in Echtzeit – es gibt keine Audiodatei, die wiederholt wird, und keine Nahtstelle zu hören.\n\nFUNKTIONEN\n• Echtzeit-Synthese – das Rauschen wird Bild für Bild berechnet und wiederholt sich nie\n• Drei-Spur-Mixer – weißes, rosa und braunes Rauschen einzeln schalten und mit eigener Lautstärke mischen\n• Sleep-Timer – stoppt automatisch nach 15, 30 oder 60 Minuten mit Live-Countdown\n• Spielt zu Ihrer Musik – mischt sich mit dem Ton anderer Apps, ohne Ihre Musik zu unterbrechen\n• Wiederherstellung nach Gerätewechsel – die Wiedergabe startet nach einem Wechsel des Ausgabegeräts oder der Abtastrate automatisch neu\n• Lokal gedacht – nichts wird aufgenommen, gespeichert oder hochgeladen\n\nIDEAL FÜR\n• Tiefe Konzentration und Lernphasen\n• Einschlafen und Durchschlafen\n• Straßen-, Büro- oder Nachbarschaftslärm ausblenden\n\nErfordert macOS 14.0 oder neuer."
+    },
+    "el": {
+      "name": "Stillnoise",
+      "subtitle": "Λευκός θόρυβος για συγκέντρωση",
+      "keywords": "λευκός θόρυβος,ροζ θόρυβος,καφέ θόρυβος,ύπνος,συγκέντρωση,χαλάρωση,περιβάλλον,χρονόμετρο",
+      "promotionalText": "Λευκός, ροζ και καφές θόρυβος σε πραγματικό χρόνο — χωρίς αρχεία ήχου, βρόχους ή ενώσεις. Αναμείξτε τρία κανάλια και ορίστε χρονόμετρο ύπνου.",
+      "description": "Το Stillnoise παράγει λευκό, ροζ και καφέ θόρυβο σε πραγματικό χρόνο — δεν υπάρχουν αρχεία ήχου για επανάληψη ούτε ενώσεις που ακούγονται.\n\nΔΥΝΑΤΟΤΗΤΕΣ\n• Σύνθεση σε πραγματικό χρόνο — ο θόρυβος υπολογίζεται καρέ-καρέ, χωρίς επαναλήψεις και χωρίς διακοπές\n• Μίκτης τριών καναλιών — ενεργοποιήστε ξεχωριστά τον λευκό, τον ροζ και τον καφέ θόρυβο και αναμείξτε τους με την ένταση κάθε καναλιού\n• Χρονόμετρο ύπνου — διακόπτεται αυτόματα μετά από 15, 30 ή 60 λεπτά με αντίστροφη μέτρηση\n• Παίζει μαζί με τη μουσική σας — αναμειγνύεται με τον ήχο άλλων εφαρμογών χωρίς να διακόπτει τη μουσική σας\n• Επαναφορά μετά από αλλαγή εξόδου — η αναπαραγωγή συνεχίζεται αυτόματα μετά από αλλαγή συσκευής ή ρυθμού δειγματοληψίας\n• Τοπικά — τίποτα δεν ηχογραφείται, αποθηκεύεται ή αποστέλλεται\n\nΙΔΑΝΙΚΟ ΓΙΑ\n• Βαθιά συγκέντρωση και μελέτη\n• Να κοιμηθείτε και να παραμείνετε κοιμισμένοι\n• Να καλυφθεί ο θόρυβος του δρόμου, του γραφείου ή των γειτόνων\n\nΑπαιτεί macOS 14.0 ή νεότερη έκδοση."
+    },
+    "en-AU": {
+      "name": "Stillnoise",
+      "subtitle": "White noise for focus & sleep",
+      "keywords": "white noise,pink noise,brown noise,sleep,focus,relax,ambient,timer,study,calm,insomnia,sound",
+      "promotionalText": "Real-time white, pink and brown noise — no audio files, no loops, no gaps. Mix three tracks, set a sleep timer, and keep your music playing.",
+      "description": "Stillnoise generates white, pink and brown noise in real time — there are no audio files to loop and no seams to hear.\n\nFEATURES\n• Real-time synthesis — noise is computed frame by frame, so it never repeats and never gaps\n• Three-track mixer — toggle white, pink and brown noise independently and blend them with per-track volume\n• Sleep timer — stop automatically after 15, 30 or 60 minutes with a live countdown\n• Plays along your music — mixes with other apps' audio without interrupting your music\n• Route-change recovery — playback resumes automatically after an output device or sample-rate change\n• Local by design — nothing is recorded, stored or uploaded\n\nPERFECT FOR\n• Deep focus and study sessions\n• Falling asleep and staying asleep\n• Masking street, office or neighbour noise\n\nRequires macOS 14.0 or later."
+    },
+    "en-CA": {
+      "name": "Stillnoise",
+      "subtitle": "White noise for focus & sleep",
+      "keywords": "white noise,pink noise,brown noise,sleep,focus,relax,ambient,timer,study,calm,insomnia,sound",
+      "promotionalText": "Real-time white, pink and brown noise — no audio files, no loops, no gaps. Mix three tracks, set a sleep timer, and keep your music playing.",
+      "description": "Stillnoise generates white, pink and brown noise in real time — there are no audio files to loop and no seams to hear.\n\nFEATURES\n• Real-time synthesis — noise is computed frame by frame, so it never repeats and never gaps\n• Three-track mixer — toggle white, pink and brown noise independently and blend them with per-track volume\n• Sleep timer — stop automatically after 15, 30 or 60 minutes with a live countdown\n• Plays along your music — mixes with other apps' audio without interrupting your music\n• Route-change recovery — playback resumes automatically after an output device or sample-rate change\n• Local by design — nothing is recorded, stored or uploaded\n\nPERFECT FOR\n• Deep focus and study sessions\n• Falling asleep and staying asleep\n• Masking street, office or neighbour noise\n\nRequires macOS 14.0 or later."
+    },
+    "en-GB": {
+      "name": "Stillnoise",
+      "subtitle": "White noise for focus & sleep",
+      "keywords": "white noise,pink noise,brown noise,sleep,focus,relax,ambient,timer,study,calm,insomnia,sound",
+      "promotionalText": "Real-time white, pink and brown noise — no audio files, no loops, no gaps. Mix three tracks, set a sleep timer, and keep your music playing.",
+      "description": "Stillnoise generates white, pink and brown noise in real time — there are no audio files to loop and no seams to hear.\n\nFEATURES\n• Real-time synthesis — noise is computed frame by frame, so it never repeats and never gaps\n• Three-track mixer — toggle white, pink and brown noise independently and blend them with per-track volume\n• Sleep timer — stop automatically after 15, 30 or 60 minutes with a live countdown\n• Plays along your music — mixes with other apps' audio without interrupting your music\n• Route-change recovery — playback resumes automatically after an output device or sample-rate change\n• Local by design — nothing is recorded, stored or uploaded\n\nPERFECT FOR\n• Deep focus and study sessions\n• Falling asleep and staying asleep\n• Masking street, office or neighbour noise\n\nRequires macOS 14.0 or later."
+    },
+    "en-US": {
+      "name": "Stillnoise",
+      "subtitle": "White noise for focus & sleep",
+      "keywords": "white noise,pink noise,brown noise,sleep,focus,relax,ambient,timer,study,calm,insomnia,sound",
+      "promotionalText": "Real-time white, pink and brown noise — no audio files, no loops, no gaps. Mix three tracks, set a sleep timer, and keep your music playing.",
+      "description": "Stillnoise generates white, pink and brown noise in real time — there are no audio files to loop and no seams to hear.\n\nFEATURES\n• Real-time synthesis — noise is computed frame by frame, so it never repeats and never gaps\n• Three-track mixer — toggle white, pink and brown noise independently and blend them with per-track volume\n• Sleep timer — stop automatically after 15, 30 or 60 minutes with a live countdown\n• Plays along your music — mixes with other apps' audio without interrupting your music\n• Route-change recovery — playback resumes automatically after an output device or sample-rate change\n• Local by design — nothing is recorded, stored or uploaded\n\nPERFECT FOR\n• Deep focus and study sessions\n• Falling asleep and staying asleep\n• Masking street, office or neighbour noise\n\nRequires macOS 14.0 or later."
+    },
+    "es-ES": {
+      "name": "Stillnoise",
+      "subtitle": "Ruido blanco para foco y sueño",
+      "keywords": "ruido blanco,ruido rosa,ruido marrón,sueño,concentración,relajación,ambiente,temporizador,estudio",
+      "promotionalText": "Ruido blanco, rosa y marrón en tiempo real: sin archivos de audio, sin bucles y sin cortes. Mezcla tres pistas, pon un temporizador y sigue con tu música.",
+      "description": "Stillnoise genera ruido blanco, rosa y marrón en tiempo real: no hay archivos de audio que repetir ni costuras que oír.\n\nFUNCIONES\n• Síntesis en tiempo real: el ruido se calcula fotograma a fotograma, sin repeticiones ni cortes\n• Mezclador de tres pistas: activa el ruido blanco, rosa y marrón por separado y mezcla cada pista con su volumen\n• Temporizador de sueño: se detiene automáticamente a los 15, 30 o 60 minutos con cuenta atrás\n• Suena junto a tu música: se mezcla con el audio de otras apps sin interrumpir tu reproducción\n• Recuperación tras cambios de salida: la reproducción se reanuda tras cambiar de dispositivo o de frecuencia\n• Local por diseño: no se graba, almacena ni envía nada\n\nIDEAL PARA\n• Sesiones de concentración profunda y estudio\n• Dormirse y seguir durmiendo\n• Enmascarar el ruido de la calle, la oficina o los vecinos\n\nRequiere macOS 14.0 o posterior."
+    },
+    "es-MX": {
+      "name": "Stillnoise",
+      "subtitle": "Ruido blanco para foco y sueño",
+      "keywords": "ruido blanco,ruido rosa,ruido marrón,sueño,concentración,relajación,ambiente,temporizador,estudio",
+      "promotionalText": "Ruido blanco, rosa y marrón en tiempo real: sin archivos de audio, sin bucles y sin cortes. Mezcla tres pistas, pon un temporizador y sigue con tu música.",
+      "description": "Stillnoise genera ruido blanco, rosa y marrón en tiempo real: no hay archivos de audio que repetir ni costuras que oír.\n\nFUNCIONES\n• Síntesis en tiempo real: el ruido se calcula cuadro a cuadro, sin repeticiones ni cortes\n• Mezclador de tres pistas: activa el ruido blanco, rosa y marrón por separado y mezcla cada pista con su volumen\n• Temporizador de sueño: se detiene automáticamente a los 15, 30 o 60 minutos con cuenta regresiva\n• Suena junto a tu música: se mezcla con el audio de otras apps sin interrumpir tu reproducción\n• Recuperación tras cambios de salida: la reproducción se reanuda tras cambiar de dispositivo o de frecuencia\n• Local por diseño: no se graba, almacena ni envía nada\n\nIDEAL PARA\n• Sesiones de concentración profunda y estudio\n• Dormirse y seguir durmiendo\n• Enmascarar el ruido de la calle, la oficina o los vecinos\n\nRequiere macOS 14.0 o posterior."
+    },
+    "fi": {
+      "name": "Stillnoise",
+      "subtitle": "Kohina keskittymiseen ja uneen",
+      "keywords": "valkoinen kohina,vaaleanpunainen kohina,ruskea kohina,uni,fokus,rentoutus,ympäristö,ajastin",
+      "promotionalText": "Valkoinen, vaaleanpunainen ja ruskea kohina reaaliajassa — ei äänitiedostoja, ei silmukoita, ei saumoja. Sekoita kolme raitaa, aseta uniajastin ja pidä musiikkisi.",
+      "description": "Stillnoise tuottaa valkoista, vaaleanpunaista ja ruskeaa kohinaa reaaliajassa — toistettavia äänitiedostoja tai kuultavia saumoja ei ole.\n\nOMINAISUUDET\n• Reaaliaikainen synteesi — kohina lasketaan kehys kerrallaan, joten se ei toistu eikä katkea\n• Kolmen raidan mikseri — kytke valkoinen, vaaleanpunainen ja ruskea kohina erikseen ja sekoita niitä kunkin raidan voimakkuudella\n• Uniajastin — pysähtyy automaattisesti 15, 30 tai 60 minuutin jälkeen laskurilla\n• Soi musiikkisi rinnalla — sekoittuu muiden sovellusten ääneen keskeyttämättä musiikkiasi\n• Palautuminen ulostulon vaihdosta — toisto jatkuu automaattisesti laitteen tai näytteenottotaajuuden vaihtuessa\n• Paikallinen — mitään ei tallenneta, säilytetä tai lähetetä\n\nSOPII ERITYISESTI\n• Syvään keskittymiseen ja opiskeluun\n• Nukahtamiseen ja yöunien turvaamiseen\n• Kadun, toimiston tai naapureiden melun peittämiseen\n\nVaatii macOS 14.0:n tai uudemman."
+    },
+    "fr-CA": {
+      "name": "Stillnoise",
+      "subtitle": "Bruit blanc pour le sommeil",
+      "keywords": "bruit blanc,bruit rose,bruit brun,sommeil,concentration,détente,ambiance,minuteur,étude,calme",
+      "promotionalText": "Bruit blanc, rose et brun généré en temps réel : aucun fichier audio, aucune boucle, aucune coupure. Mixez trois pistes, réglez un minuteur et gardez votre musique.",
+      "description": "Stillnoise génère du bruit blanc, rose et brun en temps réel : aucun fichier audio à boucler, aucune couture audible.\n\nFONCTIONNALITÉS\n• Synthèse en temps réel — le bruit est calculé image par image, sans répétition ni coupure\n• Mixeur à trois pistes — activez séparément le bruit blanc, rose et brun et dosez chaque piste\n• Minuteur de sommeil — arrêt automatique après 15, 30 ou 60 minutes avec compte à rebours\n• Joue avec votre musique — se mélange au son des autres apps sans interrompre votre lecture\n• Reprise après changement de sortie — la lecture reprend après un changement de périphérique ou de fréquence\n• Local par conception — rien n'est enregistré, stocké ni envoyé\n\nIDÉAL POUR\n• Les sessions de concentration et d'étude\n• S'endormir et rester endormi\n• Masquer le bruit de la rue, du bureau ou des voisins\n\nNécessite macOS 14.0 ou version ultérieure."
+    },
+    "fr-FR": {
+      "name": "Stillnoise",
+      "subtitle": "Bruit blanc pour le sommeil",
+      "keywords": "bruit blanc,bruit rose,bruit brun,sommeil,concentration,détente,ambiance,minuteur,étude,calme",
+      "promotionalText": "Bruit blanc, rose et brun généré en temps réel : aucun fichier audio, aucune boucle, aucune coupure. Mixez trois pistes, réglez un minuteur et gardez votre musique.",
+      "description": "Stillnoise génère du bruit blanc, rose et brun en temps réel : aucun fichier audio à boucler, aucune couture audible.\n\nFONCTIONNALITÉS\n• Synthèse en temps réel — le bruit est calculé image par image, sans répétition ni coupure\n• Mixeur à trois pistes — activez séparément le bruit blanc, rose et brun et dosez chaque piste\n• Minuteur de sommeil — arrêt automatique après 15, 30 ou 60 minutes avec compte à rebours\n• Joue avec votre musique — se mélange au son des autres apps sans interrompre votre lecture\n• Reprise après changement de sortie — la lecture reprend après un changement de périphérique ou de fréquence\n• Local par conception — rien n'est enregistré, stocké ni envoyé\n\nIDÉAL POUR\n• Les sessions de concentration et d'étude\n• S'endormir et rester endormi\n• Masquer le bruit de la rue, du bureau ou des voisins\n\nNécessite macOS 14.0 ou version ultérieure."
+    },
+    "he": {
+      "name": "Stillnoise",
+      "subtitle": "רעש לבן לריכוז ולשינה",
+      "keywords": "רעש לבן,רעש ורוד,רעש חום,שינה,ריכוז,הרפיה,צליל סביבה,טיימר,לימודים,שקט",
+      "promotionalText": "רעש לבן, ורוד וחום בזמן אמת — בלי קובצי שמע, בלי לולאות ובלי חיבורים. ערבבו שלושה ערוצים, הגדירו טיימר שינה והמוזיקה שלכם ממשיכה.",
+      "description": "Stillnoise מפיק רעש לבן, ורוד וחום בזמן אמת — אין קובצי שמע שחוזרים על עצמם ואין חיבורים שנשמעים.\n\nיכולות\n• סינתזה בזמן אמת — הרעש מחושב מסגרת אחר מסגרת, ולכן אינו חוזר ואינו נקטע\n• מיקסר שלושה ערוצים — הפעילו בנפרד רעש לבן, ורוד וחום וערבבו ביניהם בעוצמה נפרדת לכל ערוץ\n• טיימר שינה — עצירה אוטומטית אחרי 15, 30 או 60 דקות עם ספירה לאחור\n• מתנגן לצד המוזיקה שלכם — מתערבב עם שמע של אפליקציות אחרות בלי להפריע למוזיקה\n• שחזור אחרי החלפת פלט — הניגון מתחדש אוטומטית אחרי החלפת מכשיר או קצב דגימה\n• הכל מקומי — שום דבר לא מוקלט, נשמר או נשלח\n\nמתאים ל\n• ריכוז עמוק ולימודים\n• הירדמות ושינה רצופה\n• הסוואת רעשי רחוב, משרד או שכנים\n\nנדרש macOS 14.0 ומעלה."
+    },
+    "hi": {
+      "name": "Stillnoise",
+      "subtitle": "फ़ोकस और नींद के लिए सफ़ेद शोर",
+      "keywords": "सफ़ेद शोर,गुलाबी शोर,भूरा शोर,नींद,फ़ोकस,आराम,परिवेश ध्वनि,टाइमर,पढ़ाई,शांति",
+      "promotionalText": "सफ़ेद, गुलाबी और भूरा शोर रीयल-टाइम में बनता है — कोई ऑडियो फ़ाइल नहीं, कोई लूप नहीं, कोई जोड़ नहीं। तीन ट्रैक मिलाएँ, स्लीप टाइमर लगाएँ और अपना संगीत चलने दें।",
+      "description": "Stillnoise सफ़ेद, गुलाबी और भूरा शोर रीयल-टाइम में बनाता है — दोहराने के लिए कोई ऑडियो फ़ाइल नहीं और सुनने के लिए कोई जोड़ नहीं।\n\nसुविधाएँ\n• रीयल-टाइम संश्लेषण — शोर हर फ़्रेम पर गणना से बनता है, इसलिए न दोहराता है और न रुकता है\n• तीन-ट्रैक मिक्सर — सफ़ेद, गुलाबी और भूरा शोर अलग-अलग चालू करें और हर ट्रैक की वॉल्यूम से मिलाएँ\n• स्लीप टाइमर — 15, 30 या 60 मिनट बाद उलटी गिनती के साथ स्वतः रुक जाता है\n• आपके संगीत के साथ चलता है — अन्य ऐप्स की ऑडियो के साथ मिलकर आपका संगीत नहीं रोकता\n• आउटपुट बदलने पर रिकवरी — डिवाइस या सैंपल रेट बदलने पर प्लेबैक अपने आप फिर शुरू होता है\n• सब कुछ लोकल — कुछ भी रिकॉर्ड, सहेजा या भेजा नहीं जाता\n\nउपयुक्त\n• गहरी एकाग्रता और पढ़ाई के लिए\n• जल्दी सोने और पूरी रात सोने के लिए\n• सड़क, ऑफ़िस या पड़ोसियों का शोर छिपाने के लिए\n\nmacOS 14.0 या बाद का संस्करण चाहिए।"
+    },
+    "hr": {
+      "name": "Stillnoise",
+      "subtitle": "Bijeli šum za fokus i san",
+      "keywords": "bijeli šum,ružičasti šum,smeđi šum,san,fokus,opuštanje,ambijent,mjerač vremena,učenje,mir",
+      "promotionalText": "Bijeli, ružičasti i smeđi šum u stvarnom vremenu — bez zvučnih datoteka, petlji i spojeva. Pomiješajte tri zapisa i postavite mjerač vremena.",
+      "description": "Stillnoise generira bijeli, ružičasti i smeđi šum u stvarnom vremenu — nema zvučnih datoteka koje se ponavljaju ni spojeva koje biste čuli.\n\nZNAČAJKE\n• Sinteza u stvarnom vremenu — šum se računa sličicu po sličicu, pa se nikad ne ponavlja i nikad ne prekida\n• Mikser s tri zapisa — neovisno uključite bijeli, ružičasti i smeđi šum te ih miješajte glasnoćom svakog zapisa\n• Mjerač vremena za spavanje — automatski se zaustavlja nakon 15, 30 ili 60 minuta uz odbrojavanje\n• Svira uz vašu glazbu — miješa se sa zvukom drugih aplikacija bez prekidanja vaše glazbe\n• Oporavak nakon promjene izlaza — reprodukcija se sama nastavlja nakon promjene uređaja ili frekvencije uzorkovanja\n• Sve lokalno — ništa se ne snima, ne pohranjuje niti se kamo šalje\n\nIDEALNO ZA\n• Duboko fokusiranje i učenje\n• Uspavljivanje i miran san\n• Prekrivanje buke ulice, ureda ili susjeda\n\nZahtijeva macOS 14.0 ili noviji."
+    },
+    "hu": {
+      "name": "Stillnoise",
+      "subtitle": "Fehér zaj a fókuszhoz",
+      "keywords": "fehér zaj,rózsaszín zaj,barna zaj,alvás,fókusz,relaxáció,környezeti hang,időzítő,tanulás",
+      "promotionalText": "Fehér, rózsaszín és barna zaj valós időben — nincs hangfájl, nincs hurok, nincs illesztés. Keverjen három sávot, állítson be elalvásidőzítőt, a zenéje pedig szól tovább.",
+      "description": "A Stillnoise valós időben állít elő fehér, rózsaszín és barna zajt — nincs ismétlődő hangfájl, és nincs hallható illesztés.\n\nFUNKCIÓK\n• Valós idejű szintézis — a zaj képkockánként készül, így soha nem ismétlődik és nem akad meg\n• Háromsávos keverő — kapcsolja be külön a fehér, rózsaszín és barna zajt, és keverje őket a sávok saját hangerejével\n• Elalvásidőzítő — 15, 30 vagy 60 perc után automatikusan leáll, visszaszámlálással\n• Együtt szól a zenéjével — keveredik más alkalmazások hangjával, anélkül hogy megszakítaná a zenéjét\n• Helyreállítás kimenetváltás után — a lejátszás automatikusan folytatódik eszköz- vagy mintavételi frekvencia váltása után\n• Minden helyben — semmi nem kerül rögzítésre, tárolásra vagy elküldésre\n\nIDEÁLIS\n• Mély összpontosításhoz és tanuláshoz\n• Elalváshoz és a nyugodt éjszakai alváshoz\n• Utca-, iroda- vagy szomszédzaj elfedéséhez\n\nmacOS 14.0 vagy újabb szükséges."
+    },
+    "id": {
+      "name": "Stillnoise",
+      "subtitle": "Derau putih untuk fokus",
+      "keywords": "derau putih,derau merah muda,derau cokelat,tidur,fokus,relaksasi,suara latar,pewaktu,belajar",
+      "promotionalText": "Derau putih, merah muda, dan cokelat dibuat real-time — tanpa berkas audio, loop, atau sambungan. Campur tiga trek dan atur pewaktu tidur.",
+      "description": "Stillnoise menghasilkan derau putih, merah muda, dan cokelat secara real-time — tidak ada berkas audio yang diulang dan tidak ada sambungan yang terdengar.\n\nFITUR\n• Sintesis real-time — derau dihitung frame demi frame, sehingga tidak pernah berulang dan tidak pernah terputus\n• Mixer tiga trek — nyalakan derau putih, merah muda, dan cokelat secara terpisah, lalu campur dengan volume tiap trek\n• Pewaktu tidur — berhenti otomatis setelah 15, 30, atau 60 menit dengan hitung mundur\n• Mengiringi musik Anda — bercampur dengan audio aplikasi lain tanpa mengganggu musik yang sedang diputar\n• Pemulihan setelah ganti keluaran — pemutaran lanjut otomatis setelah perangkat atau frekuensi sampel berganti\n• Diproses lokal — tidak ada yang direkam, disimpan, atau dikirim\n\nCOCOK UNTUK\n• Sesi fokus mendalam dan belajar\n• Tertidur dan tidur sepanjang malam\n• Menutup kebisingan jalan, kantor, atau tetangga\n\nMemerlukan macOS 14.0 atau lebih baru."
+    },
+    "it": {
+      "name": "Stillnoise",
+      "subtitle": "Rumore bianco per il sonno",
+      "keywords": "rumore bianco,rumore rosa,rumore marrone,sonno,concentrazione,relax,ambiente,timer,studio,calma",
+      "promotionalText": "Rumore bianco, rosa e marrone in tempo reale: nessun file audio, nessun loop, nessuna giunta. Mixate tre tracce, impostate un timer e lasciate la vostra musica.",
+      "description": "Stillnoise genera rumore bianco, rosa e marrone in tempo reale: non ci sono file audio da ripetere né giunte da sentire.\n\nFUNZIONI\n• Sintesi in tempo reale: il rumore viene calcolato fotogramma per fotogramma, senza ripetizioni né interruzioni\n• Mixer a tre tracce: attivate singolarmente rumore bianco, rosa e marrone e dosate ogni traccia\n• Timer del sonno: si ferma automaticamente dopo 15, 30 o 60 minuti con conto alla rovescia\n• Suona insieme alla vostra musica: si mixa con l'audio di altre app senza interrompere la riproduzione\n• Ripresa dopo il cambio di uscita: la riproduzione riprende dopo un cambio di dispositivo o di frequenza\n• Tutto in locale: nulla viene registrato, salvato o inviato\n\nIDEALE PER\n• Sessioni di concentrazione profonda e studio\n• Addormentarsi e dormire tutta la notte\n• Coprire il rumore della strada, dell'ufficio o dei vicini\n\nRichiede macOS 14.0 o successivo."
+    },
+    "ja": {
+      "name": "Stillnoise",
+      "subtitle": "集中と睡眠のためのホワイトノイズ",
+      "keywords": "ホワイトノイズ,ピンクノイズ,ブラウンノイズ,睡眠,集中,リラックス,環境音,タイマー,勉強,静か,不眠",
+      "promotionalText": "ホワイト・ピンク・ブラウンノイズをリアルタイム生成。音声ファイルもループの継ぎ目もありません。3トラックをミックスし、スリープタイマーを設定。音楽もそのまま再生できます。",
+      "description": "Stillnoise はホワイト、ピンク、ブラウンノイズをリアルタイムで生成します。ループする音声ファイルがないため、継ぎ目も聞こえません。\n\n機能\n• リアルタイム合成 — フレーム単位で生成するので、繰り返しも途切れもありません\n• 3トラックミキサー — ホワイト、ピンク、ブラウンノイズを個別にオン/オフし、トラックごとの音量でブレンド\n• スリープタイマー — 15・30・60 分後に自動停止し、カウントダウンを表示\n• 音楽と一緒に再生 — 他のアプリの音声とミックスされ、再生中の音楽を妨げません\n• 出力変更からの自動復帰 — 出力デバイスやサンプルレートが変わっても自動的に再開\n• ローカル完結 — 録音・保存・アップロードは一切行いません\n\nこんな方に\n• 深い集中や勉強の時間に\n• 寝つきと睡眠の維持に\n• 街の音やオフィス、近隣の騒音をかき消したいときに\n\nmacOS 14.0 以降が必要です。"
+    },
+    "ko": {
+      "name": "Stillnoise",
+      "subtitle": "집중과 수면을 위한 화이트 노이즈",
+      "keywords": "화이트노이즈,핑크노이즈,브라운노이즈,수면,집중,휴식,환경음,타이머,공부,조용,불면",
+      "promotionalText": "화이트·핑크·브라운 노이즈를 실시간으로 생성합니다. 오디오 파일도, 반복되는 이음매도 없습니다. 세 트랙을 믹스하고 수면 타이머를 설정하세요. 음악 재생도 그대로 유지됩니다.",
+      "description": "Stillnoise는 화이트, 핑크, 브라운 노이즈를 실시간으로 생성합니다. 반복할 오디오 파일이 없으므로 이음매도 들리지 않습니다.\n\n기능\n• 실시간 합성 — 프레임 단위로 계산해 반복도 끊김도 없습니다\n• 3트랙 믹서 — 화이트, 핑크, 브라운 노이즈를 각각 켜고 끄며 트랙별 음량으로 섞습니다\n• 수면 타이머 — 15, 30, 60분 후 자동 종료되며 남은 시간을 표시합니다\n• 음악과 함께 재생 — 다른 앱의 오디오와 섞여 재생 중인 음악을 방해하지 않습니다\n• 출력 변경 복구 — 출력 기기나 샘플레이트가 바뀌면 자동으로 다시 재생합니다\n• 로컬 중심 — 녹음, 저장, 업로드를 하지 않습니다\n\n이런 분께\n• 깊이 있는 집중과 공부\n• 잠들기까지, 그리고 밤새 잘 자기\n• 거리, 사무실, 이웃의 소음을 가리고 싶을 때\n\nmacOS 14.0 이상이 필요합니다."
+    },
+    "ms": {
+      "name": "Stillnoise",
+      "subtitle": "Bunyi putih untuk fokus",
+      "keywords": "bunyi putih,bunyi merah jambu,bunyi perang,tidur,fokus,relaksasi,bunyi latar,pemasa,belajar",
+      "promotionalText": "Bunyi putih, merah jambu dan perang dijana masa nyata — tanpa fail audio, gelung atau sambungan. Gabung tiga trek dan tetapkan pemasa tidur.",
+      "description": "Stillnoise menjana bunyi putih, merah jambu dan perang secara masa nyata — tiada fail audio untuk diulang dan tiada sambungan untuk didengar.\n\nCIRI-CIRI\n• Sintesis masa nyata — bunyi dikira bingkai demi bingkai, jadi ia tidak pernah berulang dan tidak pernah terputus\n• Pengadun tiga trek — hidupkan bunyi putih, merah jambu dan perang secara berasingan dan gabungkan dengan kelantangan setiap trek\n• Pemasa tidur — berhenti secara automatik selepas 15, 30 atau 60 minit dengan kira detik\n• Bermain bersama muzik anda — bergabung dengan audio aplikasi lain tanpa mengganggu muzik anda\n• Pemulihan selepas tukar output — main balik diteruskan secara automatik selepas menukar peranti atau kadar sampel\n• Diproses setempat — tiada apa-apa dirakam, disimpan atau dihantar\n\nSESUAI UNTUK\n• Sesi fokus mendalam dan belajar\n• Tidur lena dan tidur sepanjang malam\n• Menutup bunyi bising jalan, pejabat atau jiran\n\nMemerlukan macOS 14.0 atau lebih baharu."
+    },
+    "nl-NL": {
+      "name": "Stillnoise",
+      "subtitle": "Witte ruis voor focus en slaap",
+      "keywords": "witte ruis,roze ruis,bruine ruis,slaap,focus,ontspanning,omgeving,timer,studie,rust",
+      "promotionalText": "Witte, roze en bruine ruis in realtime — geen audiobestanden, geen lussen, geen overgangen. Mix drie sporen, stel een slaaptimer in en houd je muziek aan.",
+      "description": "Stillnoise genereert witte, roze en bruine ruis in realtime — er is geen audiobestand dat herhaalt en geen overgang te horen.\n\nFUNCTIES\n• Realtime synthese — de ruis wordt beeld voor beeld berekend, dus geen herhaling en geen gaten\n• Mixer met drie sporen — schakel witte, roze en bruine ruis afzonderlijk in en meng ze met het volume per spoor\n• Slaaptimer — stopt automatisch na 15, 30 of 60 minuten met een live aftelling\n• Speelt mee met je muziek — mengt zich met het geluid van andere apps zonder je muziek te onderbreken\n• Herstel na wisselen van uitvoer — het afspelen hervat automatisch na een wissel van apparaat of samplefrequentie\n• Lokaal ontworpen — er wordt niets opgenomen, bewaard of verstuurd\n\nIDEAAL VOOR\n• Diepe concentratie en studiesessies\n• In slaap vallen en doorslapen\n• Straat-, kantoor- of burengeluid maskeren\n\nVereist macOS 14.0 of nieuwer."
+    },
+    "no": {
+      "name": "Stillnoise",
+      "subtitle": "Hvit støy for fokus og søvn",
+      "keywords": "hvit støy,rosa støy,brun støy,søvn,fokus,avslapning,omgivelse,timer,studier,ro",
+      "promotionalText": "Hvit, rosa og brun støy i sanntid — ingen lydfiler, ingen sløyfer, ingen skjøter. Miks tre spor, still inn søvntimer og behold musikken din.",
+      "description": "Stillnoise genererer hvit, rosa og brun støy i sanntid — det er ingen lydfiler som gjentas og ingen skjøter å høre.\n\nFUNKSJONER\n• Syntese i sanntid — støyen beregnes bilde for bilde, så den gjentas aldri og hakker aldri\n• Mikser med tre spor — slå hvit, rosa og brun støy av og på uavhengig, og bland dem med volumet til hvert spor\n• Søvntimer — stopper automatisk etter 15, 30 eller 60 minutter med nedtelling\n• Spiller sammen med musikken din — blander seg med lyden fra andre apper uten å avbryte musikken\n• Gjenoppretting etter bytte av utgang — avspillingen fortsetter automatisk etter bytte av enhet eller samplingsfrekvens\n• Lokalt fra starten — ingenting tas opp, lagres eller sendes\n\nPERFEKT FOR\n• Dyp konsentrasjon og studier\n• Å sovne og sove gjennom natten\n• Å dekke over lyd fra gata, kontoret eller naboene\n\nKrever macOS 14.0 eller nyere."
+    },
+    "pl": {
+      "name": "Stillnoise",
+      "subtitle": "Biały szum dla skupienia i snu",
+      "keywords": "biały szum,różowy szum,brązowy szum,sen,skupienie,relaks,otoczenie,minutnik,nauka,spokój",
+      "promotionalText": "Biały, różowy i brązowy szum w czasie rzeczywistym — bez plików audio, bez pętli i bez łączeń. Zmieszaj trzy ścieżki, ustaw minutnik snu i nie przerywaj muzyki.",
+      "description": "Stillnoise generuje biały, różowy i brązowy szum w czasie rzeczywistym — nie ma plików audio do zapętlania ani łączeń, które słychać.\n\nFUNKCJE\n• Synteza w czasie rzeczywistym — szum jest obliczany klatka po klatce, więc się nie powtarza i nie przerywa\n• Mikser trzech ścieżek — włączaj biały, różowy i brązowy szum niezależnie i mieszaj je głośnością każdej ścieżki\n• Minutnik snu — zatrzymuje odtwarzanie automatycznie po 15, 30 lub 60 minutach z odliczaniem\n• Gra razem z Twoją muzyką — miesza się z dźwiękiem innych aplikacji, nie przerywając Twojej muzyki\n• Wznowienie po zmianie wyjścia — odtwarzanie wraca automatycznie po zmianie urządzenia lub częstotliwości próbkowania\n• Wszystko lokalnie — nic nie jest nagrywane, zapisywane ani wysyłane\n\nIDEALNY DO\n• Głębokiego skupienia i nauki\n• Zasypiania i przesypiania nocy\n• Maskowania hałasu ulicy, biura lub sąsiadów\n\nWymaga systemu macOS 14.0 lub nowszego."
+    },
+    "pt-BR": {
+      "name": "Stillnoise",
+      "subtitle": "Ruído branco para foco e sono",
+      "keywords": "ruído branco,ruído rosa,ruído marrom,sono,foco,relaxamento,ambiente,temporizador,estudo,calma",
+      "promotionalText": "Ruído branco, rosa e marrom em tempo real: sem arquivos de áudio, sem loops e sem cortes. Misture três faixas, defina um temporizador e mantenha sua música.",
+      "description": "O Stillnoise gera ruído branco, rosa e marrom em tempo real: não há arquivos de áudio para repetir nem emendas para ouvir.\n\nRECURSOS\n• Síntese em tempo real: o ruído é calculado quadro a quadro, sem repetição e sem falhas\n• Mixer de três faixas: ative ruído branco, rosa e marrom separadamente e misture com o volume de cada faixa\n• Temporizador de sono: para automaticamente após 15, 30 ou 60 minutos com contagem regressiva\n• Toca junto com sua música: mistura-se ao áudio de outros apps sem interromper sua reprodução\n• Recuperação após troca de saída: a reprodução volta sozinha depois de trocar o dispositivo ou a taxa de amostragem\n• Local por design: nada é gravado, armazenado ou enviado\n\nPERFEITO PARA\n• Sessões de foco profundo e estudo\n• Adormecer e continuar dormindo\n• Mascarar o barulho da rua, do escritório ou dos vizinhos\n\nRequer macOS 14.0 ou posterior."
+    },
+    "pt-PT": {
+      "name": "Stillnoise",
+      "subtitle": "Ruído branco para foco e sono",
+      "keywords": "ruído branco,ruído rosa,ruído castanho,sono,foco,relaxamento,ambiente,temporizador,estudo,calma",
+      "promotionalText": "Ruído branco, rosa e castanho em tempo real: sem ficheiros de áudio, sem loops e sem cortes. Misture três faixas, defina um temporizador e mantenha a sua música.",
+      "description": "O Stillnoise gera ruído branco, rosa e castanho em tempo real: não há ficheiros de áudio para repetir nem emendas para ouvir.\n\nFUNCIONALIDADES\n• Síntese em tempo real: o ruído é calculado fotograma a fotograma, sem repetição e sem falhas\n• Misturador de três faixas: ative ruído branco, rosa e castanho em separado e misture com o volume de cada faixa\n• Temporizador de sono: para automaticamente após 15, 30 ou 60 minutos com contagem decrescente\n• Toca com a sua música: mistura-se com o áudio de outras apps sem interromper a sua reprodução\n• Recuperação após troca de saída: a reprodução retoma sozinha depois de trocar o dispositivo ou a taxa de amostragem\n• Local por conceção: nada é gravado, guardado ou enviado\n\nPERFEITO PARA\n• Sessões de foco profundo e estudo\n• Adormecer e continuar a dormir\n• Mascarar o ruído da rua, do escritório ou dos vizinhos\n\nRequer macOS 14.0 ou posterior."
+    },
+    "ro": {
+      "name": "Stillnoise",
+      "subtitle": "Zgomot alb pentru somn",
+      "keywords": "zgomot alb,zgomot roz,zgomot maro,somn,concentrare,relaxare,ambianță,temporizator,studiu",
+      "promotionalText": "Zgomot alb, roz și maro în timp real — fără fișiere audio, fără bucle, fără îmbinări. Amestecați trei piste, setați temporizatorul de somn și muzica rămâne pornită.",
+      "description": "Stillnoise generează zgomot alb, roz și maro în timp real — nu există fișiere audio care să se repete și nicio îmbinare de auzit.\n\nFUNCȚII\n• Sinteză în timp real — zgomotul este calculat cadru cu cadru, deci nu se repetă și nu se întrerupe\n• Mixer cu trei piste — activați separat zgomotul alb, roz și maro și amestecați-le cu volumul fiecărei piste\n• Temporizator de somn — se oprește automat după 15, 30 sau 60 de minute, cu numărătoare inversă\n• Redă alături de muzica dvs. — se amestecă cu sunetul altor aplicații fără a întrerupe muzica\n• Refacere după schimbarea ieșirii — redarea reia automat după schimbarea dispozitivului sau a frecvenței de eșantionare\n• Totul local — nimic nu este înregistrat, stocat sau trimis\n\nIDEAL PENTRU\n• Sesiuni de concentrare profundă și studiu\n• Adormire și somn neîntrerupt\n• Mascarea zgomotului de pe stradă, din birou sau de la vecini\n\nNecesită macOS 14.0 sau mai recent."
+    },
+    "ru": {
+      "name": "Stillnoise",
+      "subtitle": "Белый шум для фокуса и сна",
+      "keywords": "белый шум,розовый шум,коричневый шум,сон,фокус,расслабление,фон,таймер,учёба,тишина",
+      "promotionalText": "Белый, розовый и коричневый шум в реальном времени — без аудиофайлов, без петель и без стыков. Смешивайте три дорожки, ставьте таймер сна и не прерывайте музыку.",
+      "description": "Stillnoise создаёт белый, розовый и коричневый шум в реальном времени — нет аудиофайлов, которые повторяются, и нет слышимых стыков.\n\nВОЗМОЖНОСТИ\n• Синтез в реальном времени — шум вычисляется покадрово, без повторов и разрывов\n• Микшер из трёх дорожек — включайте белый, розовый и коричневый шум отдельно и смешивайте их громкостью каждой дорожки\n• Таймер сна — автоматическая остановка через 15, 30 или 60 минут с обратным отсчётом\n• Звучит вместе с музыкой — смешивается со звуком других приложений, не прерывая вашу музыку\n• Восстановление после смены вывода — воспроизведение возобновляется после смены устройства или частоты дискретизации\n• Всё локально — ничего не записывается, не сохраняется и не отправляется\n\nПОДОЙДЁТ ДЛЯ\n• Глубокой концентрации и учёбы\n• Засыпания и крепкого сна\n• Маскировки уличного, офисного или соседского шума\n\nТребуется macOS 14.0 или новее."
+    },
+    "sk": {
+      "name": "Stillnoise",
+      "subtitle": "Biely šum na sústredenie",
+      "keywords": "biely šum,ružový šum,hnedý šum,spánok,sústredenie,relaxácia,prostredie,časovač,štúdium,pokoj",
+      "promotionalText": "Biely, ružový a hnedý šum v reálnom čase — žiadne zvukové súbory, žiadne slučky, žiadne spoje. Zmiešajte tri stopy, nastavte časovač spánku a hudba hrá ďalej.",
+      "description": "Stillnoise generuje biely, ružový a hnedý šum v reálnom čase — nie je žiadny zvukový súbor, ktorý by sa opakoval, ani spoj, ktorý by ste počuli.\n\nFUNKCIE\n• Syntéza v reálnom čase — šum sa počíta snímku po snímke, takže sa neopakuje a neprerušuje\n• Trojstopový mixér — zapínajte biely, ružový a hnedý šum nezávisle a miešajte ich hlasitosťou každej stopy\n• Časovač spánku — automaticky zastaví po 15, 30 alebo 60 minútach s odpočtom\n• Hrá spolu s vašou hudbou — mieša sa so zvukom ostatných aplikácií bez prerušenia vašej hudby\n• Obnova po zmene výstupu — prehrávanie sa samo obnoví po zmene zariadenia alebo vzorkovacej frekvencie\n• Všetko lokálne — nič sa nenahráva, neukladá ani neodosiela\n\nIDEÁLNE NA\n• Hlboké sústredenie a štúdium\n• Zaspávanie a nerušený spánok\n• Prekrytie hluku ulice, kancelárie alebo susedov\n\nVyžaduje macOS 14.0 alebo novší."
+    },
+    "sv": {
+      "name": "Stillnoise",
+      "subtitle": "Vitt brus för fokus och sömn",
+      "keywords": "vitt brus,rosa brus,brunt brus,sömn,fokus,avslappning,omgivning,timer,studier,lugn",
+      "promotionalText": "Vitt, rosa och brunt brus i realtid — inga ljudfiler, inga loopar, inga skarvar. Mixa tre spår, ställ in en sömntimer och behåll din musik.",
+      "description": "Stillnoise genererar vitt, rosa och brunt brus i realtid — det finns inga ljudfiler att loopa och inga skarvar att höra.\n\nFUNKTIONER\n• Syntes i realtid — bruset beräknas bildruta för bildruta, så det upprepas aldrig och hackar aldrig\n• Mixer med tre spår — slå på vitt, rosa och brunt brus var för sig och blanda dem med varje spårs volym\n• Sömntimer — stoppar automatiskt efter 15, 30 eller 60 minuter med nedräkning\n• Spelar tillsammans med din musik — blandar sig med ljudet från andra appar utan att avbryta din musik\n• Återhämtning efter bytt utgång — uppspelningen återupptas automatiskt efter byte av enhet eller samplingsfrekvens\n• Lokalt från början — inget spelas in, lagras eller skickas\n\nPERFEKT FÖR\n• Djup koncentration och studier\n• Att somna och sova hela natten\n• Att maskera ljud från gatan, kontoret eller grannarna\n\nKräver macOS 14.0 eller senare."
+    },
+    "th": {
+      "name": "Stillnoise",
+      "subtitle": "ไวต์นอยส์เพื่อสมาธิและการนอน",
+      "keywords": "ไวต์นอยส์,พิงก์นอยส์,บราวน์นอยส์,นอนหลับ,สมาธิ,ผ่อนคลาย,เสียงแวดล้อม,ตั้งเวลา,อ่านหนังสือ",
+      "promotionalText": "สร้างเสียงไวต์ พิงก์ และบราวน์นอยส์แบบเรียลไทม์ ไม่มีไฟล์เสียง ไม่มีลูป ไม่มีรอยต่อ มิกซ์สามแทร็ก ตั้งเวลานอน และฟังเพลงต่อได้",
+      "description": "Stillnoise สร้างเสียงไวต์ พิงก์ และบราวน์นอยส์แบบเรียลไทม์ จึงไม่มีไฟล์เสียงให้วนซ้ำ และไม่มีรอยต่อให้ได้ยิน\n\nฟีเจอร์\n• สังเคราะห์แบบเรียลไทม์ — คำนวณเสียงทีละเฟรม จึงไม่ซ้ำและไม่สะดุด\n• มิกเซอร์สามแทร็ก — เปิดปิดไวต์ พิงก์ และบราวน์นอยส์แยกกัน แล้วผสมด้วยระดับเสียงของแต่ละแทร็ก\n• ตั้งเวลานอน — หยุดอัตโนมัติหลัง 15, 30 หรือ 60 นาที พร้อมนับถอยหลัง\n• เล่นคู่กับเพลงของคุณ — ผสมกับเสียงของแอปอื่นโดยไม่ขัดจังหวะเพลงที่กำลังเล่น\n• กู้คืนหลังเปลี่ยนช่องเสียง — เล่นต่ออัตโนมัติหลังเปลี่ยนอุปกรณ์หรืออัตราสุ่มสัญญาณ\n• ทำงานบนเครื่อง — ไม่มีการบันทึก จัดเก็บ หรือส่งข้อมูลใด ๆ\n\nเหมาะสำหรับ\n• ช่วงที่ต้องการสมาธิสูงและการอ่านหนังสือ\n• การกล่อมให้หลับและหลับยาว\n• กลบเสียงรบกวนจากถนน ออฟฟิศ หรือเพื่อนบ้าน\n\nต้องใช้ macOS 14.0 ขึ้นไป"
+    },
+    "tr": {
+      "name": "Stillnoise",
+      "subtitle": "Odak için beyaz gürültü",
+      "keywords": "beyaz gürültü,pembe gürültü,kahverengi gürültü,uyku,odak,rahatlama,ortam,zamanlayıcı,ders",
+      "promotionalText": "Beyaz, pembe ve kahverengi gürültü gerçek zamanlı üretilir — ses dosyası yok, döngü yok, ek yeri yok. Üç kanalı karıştırın, uyku zamanlayıcısı kurun, müziğiniz sürsün.",
+      "description": "Stillnoise beyaz, pembe ve kahverengi gürültüyü gerçek zamanlı üretir — döngüye alınacak ses dosyası ve duyulacak ek yeri yoktur.\n\nÖZELLİKLER\n• Gerçek zamanlı sentez — gürültü kare kare hesaplanır, bu yüzden tekrarlamaz ve kesilmez\n• Üç kanallı mikser — beyaz, pembe ve kahverengi gürültüyü ayrı ayrı açıp kapatın, kanal ses düzeyiyle karıştırın\n• Uyku zamanlayıcısı — 15, 30 veya 60 dakika sonra geri sayımla otomatik durur\n• Müziğinizle birlikte çalar — diğer uygulamaların sesiyle karışır, müziğinizi kesmez\n• Çıkış değişiminde kurtarma — aygıt veya örnekleme hızı değişince oynatma otomatik sürer\n• Yerel tasarım — hiçbir şey kaydedilmez, saklanmaz veya gönderilmez\n\nŞUNLAR İÇİN İDEAL\n• Derin odak ve ders çalışma\n• Uykuya dalmak ve deliksiz uyumak\n• Sokak, ofis veya komşu gürültüsünü bastırmak\n\nmacOS 14.0 veya daha yenisini gerektirir."
+    },
+    "uk": {
+      "name": "Stillnoise",
+      "subtitle": "Білий шум для фокуса та сну",
+      "keywords": "білий шум,рожевий шум,коричневий шум,сон,фокус,розслаблення,фон,таймер,навчання,тиша",
+      "promotionalText": "Білий, рожевий і коричневий шум у реальному часі — без аудіофайлів, без петель і без стиків. Змішуйте три доріжки, ставте таймер сну й не переривайте музику.",
+      "description": "Stillnoise створює білий, рожевий і коричневий шум у реальному часі — немає аудіофайлів, які повторюються, і немає чутних стиків.\n\nМОЖЛИВОСТІ\n• Синтез у реальному часі — шум обчислюється покадрово, без повторів і розривів\n• Мікшер із трьох доріжок — вмикайте білий, рожевий і коричневий шум окремо та змішуйте їх гучністю кожної доріжки\n• Таймер сну — автоматична зупинка через 15, 30 або 60 хвилин зі зворотним відліком\n• Звучить разом із вашою музикою — змішується зі звуком інших застосунків, не перериваючи вашу музику\n• Відновлення після зміни виводу — відтворення поновлюється після зміни пристрою або частоти дискретизації\n• Усе локально — нічого не записується, не зберігається й нікуди не надсилається\n\nПІДІЙДЕ ДЛЯ\n• Глибокої концентрації та навчання\n• Засинання й міцного сну\n• Маскування вуличного, офісного або сусідського шуму\n\nПотрібен macOS 14.0 або новіший."
+    },
+    "vi": {
+      "name": "Stillnoise",
+      "subtitle": "Tiếng ồn trắng cho giấc ngủ",
+      "keywords": "tiếng ồn trắng,tiếng ồn hồng,tiếng ồn nâu,giấc ngủ,tập trung,thư giãn,âm thanh nền,hẹn giờ,học tập",
+      "promotionalText": "Tiếng ồn trắng, hồng và nâu được tạo theo thời gian thực — không có tệp âm thanh, không vòng lặp, không điểm nối. Trộn ba kênh, hẹn giờ ngủ và vẫn nghe nhạc bình thường.",
+      "description": "Stillnoise tạo tiếng ồn trắng, hồng và nâu theo thời gian thực — không có tệp âm thanh để lặp lại và không có điểm nối nào để nghe thấy.\n\nTÍNH NĂNG\n• Tổng hợp theo thời gian thực — tiếng ồn được tính từng khung hình nên không bao giờ lặp và không bị đứt\n• Bộ trộn ba kênh — bật tắt riêng tiếng ồn trắng, hồng và nâu, trộn bằng âm lượng của từng kênh\n• Hẹn giờ ngủ — tự dừng sau 15, 30 hoặc 60 phút kèm đếm ngược\n• Phát cùng nhạc của bạn — hòa vào âm thanh của ứng dụng khác mà không làm gián đoạn nhạc đang phát\n• Khôi phục sau khi đổi đầu ra — tự động phát lại sau khi đổi thiết bị hoặc tần số lấy mẫu\n• Xử lý cục bộ — không ghi âm, không lưu trữ, không gửi đi đâu cả\n\nPHÙ HỢP CHO\n• Những buổi tập trung sâu và học tập\n• Dễ ngủ và ngủ trọn giấc\n• Che tiếng ồn đường phố, văn phòng hoặc hàng xóm\n\nYêu cầu macOS 14.0 trở lên."
+    },
+    "zh-Hans": {
+      "name": "Stillnoise",
+      "subtitle": "专注与助眠的白噪音",
+      "keywords": "白噪音,粉噪音,棕噪音,助眠,专注,放松,环境音,定时,学习,安静,失眠,睡眠",
+      "promotionalText": "实时生成白、粉、棕三种噪音——没有音频文件，没有循环接缝。三轨混音、睡眠定时，并且不影响你正在播放的音乐。",
+      "description": "Stillnoise 实时生成白噪音、粉噪音与棕噪音——没有音频文件可循环，也就没有接缝。\n\n功能\n• 实时合成——逐帧计算噪音，永不重复、永不断档\n• 三轨混音——白、粉、棕噪音独立开关，按轨道音量自由混合\n• 睡眠定时——15、30、60 分钟后自动停止，带实时倒计时\n• 与音乐共存——与其他应用的音频混合播放，不打断你正在听的内容\n• 路由变化自愈——输出设备或采样率变化后自动恢复播放\n• 本地优先——不录音、不存储、不上传\n\n适合\n• 深度专注与学习\n• 入睡与整夜安睡\n• 屏蔽街道、办公室或邻居的噪音\n\n需要 macOS 14.0 或更高版本。"
+    },
+    "zh-Hant": {
+      "name": "Stillnoise",
+      "subtitle": "專注與助眠的白噪音",
+      "keywords": "白噪音,粉噪音,棕噪音,助眠,專注,放鬆,環境音,定時,學習,安靜,失眠,睡眠",
+      "promotionalText": "即時產生白、粉、棕三種噪音——沒有音訊檔案，沒有循環接縫。三軌混音、睡眠定時，且不影響你正在播放的音樂。",
+      "description": "Stillnoise 即時產生白噪音、粉噪音與棕噪音——沒有音訊檔案可循環，也就沒有接縫。\n\n功能\n• 即時合成——逐格計算噪音，永不重複、永不中斷\n• 三軌混音——白、粉、棕噪音獨立開關，依軌道音量自由混合\n• 睡眠定時——15、30、60 分鐘後自動停止，具即時倒數\n• 與音樂共存——與其他應用程式的音訊混合播放，不打斷你正在聽的內容\n• 路由變化自癒——輸出裝置或取樣率變化後自動恢復播放\n• 本機優先——不錄音、不儲存、不上傳\n\n適合\n• 深度專注與學習\n• 入睡與整夜安睡\n• 隔絕街道、辦公室或鄰居的噪音\n\n需要 macOS 14.0 或以上版本。"
+    }
+  }
+}
