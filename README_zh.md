@@ -36,6 +36,9 @@ open Stillnoise.xcodeproj   # 选择 Stillnoise scheme 运行
 - `Packages/PluginWhiteNoise/` — 插件包（噪音引擎、混音界面、关于与说明书视图）
 - `marketing/` — App Store 元数据与图标源文件
 - `scripts/check-localizations.py` — 校验所有字符串目录覆盖 38 种语言
+- `scripts/check-metadata.py` — 校验 App Store 元数据不超出 App Store Connect 的字段上限
+- `scripts/test-all-packages.sh` — 遍历 `Packages/` 下所有包运行 `swift test`
+- `scripts/tests/` — CI 脚本的回归测试
 - `scripts/render-screenshots.py` — 用字符串目录渲染 App Store 截图（产物不入库）
 - `scripts/asc-publish.py` — 把元数据、截图、定价、地区与年龄分级推到 App Store Connect，停在「待提交审核」
 
@@ -50,6 +53,22 @@ cd Packages/PluginWhiteNoise && swift test
 ```sh
 STILLNOISE_AUDIO_TESTS=1 swift test
 ```
+
+运行全部包的测试，以及元数据、本地化与脚本校验：
+
+```sh
+./scripts/test-all-packages.sh
+python3 scripts/check-metadata.py
+python3 scripts/check-localizations.py
+bash scripts/tests/test-bump-version.sh
+bash scripts/tests/test-shell-scripts.sh
+```
+
+### CI
+
+- `ci.yml`：push 或 PR 到 `main` / `dev` 时运行上面的全部校验。
+- `bump.yaml`：push 到 `main` 时按 Conventional Commits 计算下一个版本，更新 `project.xcproj` 的 `MARKETING_VERSION` 与 `CURRENT_PROJECT_VERSION`，打 `vX.Y.Z` 标签，并把 `main` 合并回 `dev`。
+- `release.yml`：按新标签生成 changelog 并发布 GitHub Release。
 
 ## 🔒 隐私
 

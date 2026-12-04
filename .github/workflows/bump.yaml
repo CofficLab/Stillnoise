@@ -1,0 +1,113 @@
+name: Bump
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+env:
+  PROJECT: Stillnoise.xcodeproj
+
+concurrency:
+  group: bump-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 验证各 Swift 包测试
+        run: ./scripts/test-all-packages.sh
+
+      - name: 验证 App Store 元数据
+        run: python3 scripts/check-metadata.py
+
+      - name: 验证本地化标签
+        run: python3 scripts/check-localizations.py
+
+      - name: 验证脚本回归测试
+        run: |
+          bash scripts/tests/test-bump-version.sh
+          bash scripts/tests/test-shell-scripts.sh
+
+  bump:
+    needs: verify
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: 计算下一个版本
+        id: version
+        run: |
+          chmod +x .github/scripts/bump-version.sh
+          chmod +x .github/scripts/calculate-version.sh
+
+          LAST_TAG=$(git describe --tags --match "v*" --abbrev=0 2>/dev/null || echo "v0.0.0")
+          LAST_TAG="${LAST_TAG#v}"
+          NEW_VERSION=$(.github/scripts/calculate-version.sh)
+          echo "new_version=$NEW_VERSION" >> "$GITHUB_ENV"
+          echo "prev_version=$LAST_TAG" >> "$GITHUB_ENV"
+          echo "New Version: $NEW_VERSION"
+
+      - name: 更新版本号
+        run: |
+          sed -i '' "s/\"MARKETING_VERSION\": \"[^\"]*\"/\"MARKETING_VERSION\": \"${{ env.new_version }}\"/" "$PROJECT/project.xcproj"
+
+      - name: 更新构建号
+        run: |
+          CURRENT_BUILD=$(grep -m1 '"CURRENT_PROJECT_VERSION"' "$PROJECT/project.xcproj" | sed 's/.*: *"\([0-9]*\)".*/\1/' | xargs)
+          sed -i '' "s/\"CURRENT_PROJECT_VERSION\": \"[0-9]*\"/\"CURRENT_PROJECT_VERSION\": \"$((CURRENT_BUILD + 1))\"/" "$PROJECT/project.xcproj"
+
+      - name: 打标签并推送
+        uses: stefanzweifel/git-auto-commit-action@v4
+        with:
+          commit_message: "ci: bump to ${{ env.new_version }}"
+          commit_user_name: GitHub Action
+          tagging_message: "v${{ env.new_version }}"
+          push_options: "--tags"
+          branch: main
+
+      - name: 输出摘要
+        if: always()
+        run: |
+          NEW_BUILD=$(grep -m1 '"CURRENT_PROJECT_VERSION"' "$PROJECT/project.xcproj" | sed 's/.*: *"\([0-9]*\)".*/\1/' | xargs)
+          echo "## ✅ 版本 Bump 完成" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "| 项目 | 详情 |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| :--- | :--- |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| **版本变化** | \`${{ env.prev_version }}\` → \`${{ env.new_version }}\` |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| **构建号** | \`$NEW_BUILD\` |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| **Git 标签** | \`v${{ env.new_version }}\` |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| **分支** | \`main\` |" >> "$GITHUB_STEP_SUMMARY"
+
+  sync-dev:
+    needs: bump
+    runs-on: ubuntu-latest
+    concurrency:
+      group: sync-dev
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 同步 dev 分支
+        run: |
+          if git ls-remote --heads origin dev | grep -q refs/heads/dev; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git checkout -B dev origin/dev
+            git merge --no-edit origin/main
+            git push origin dev
+          else
+            echo "dev 分支尚不存在，跳过同步"
+          fi
