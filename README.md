@@ -1,6 +1,6 @@
-# Stillnoise
+# Noisecove
 
-Stillnoise is a focused macOS white-noise app: real-time generated white, pink and brown noise for focus and sleep — no audio files, no loops, no gaps.
+Noisecove is a focused macOS white-noise app: real-time generated white, pink and brown noise for focus and sleep — no audio files, no loops, no gaps.
 
 📖 [中文版](README_zh.md) | English
 
@@ -53,4 +53,4 @@ STILLNOISE_AUDIO_TESTS=1 swift test
 
 ## 🔒 Privacy
 
-Stillnoise generates noise locally in real time. No audio is recorded, stored or sent anywhere.
+Noisecove generates noise locally in real time. No audio is recorded, stored or sent anywhere.

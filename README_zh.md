@@ -1,6 +1,6 @@
-# Stillnoise
+# Noisecove
 
-Stillnoise 是一款专注的 macOS 白噪音应用：实时生成白、粉、棕三种噪音，助你专注与入睡——没有音频文件，没有循环接缝。
+Noisecove 是一款专注的 macOS 白噪音应用：实时生成白、粉、棕三种噪音，助你专注与入睡——没有音频文件，没有循环接缝。
 
 📖 [English](README.md) | 中文
 
@@ -53,4 +53,4 @@ STILLNOISE_AUDIO_TESTS=1 swift test
 
 ## 🔒 隐私
 
-Stillnoise 在本机实时生成噪声，不会录制、存储或发送任何音频。
+Noisecove 在本机实时生成噪声，不会录制、存储或发送任何音频。

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 Stillnoise 推到 App Store Connect 的「待提交审核」状态。
+"""把 Noisecove 推到 App Store Connect 的「待提交审核」状态。
 
 脚本只做准备工作：注册 Bundle ID、校验 App 记录、创建 1.0 版本、写入 39 种语言的
 名称/副标题/关键词/描述/促销文本、上传截图、设为免费、开放全部地区、填写年龄分级、
@@ -216,7 +216,7 @@ def ensure_bundle_id(asc: ASC, identifier: str) -> None:
     asc.post("/v1/bundleIds", {
         "data": {
             "type": "bundleIds",
-            "attributes": {"name": "Stillnoise", "platform": "MAC_OS", "identifier": identifier},
+            "attributes": {"name": "Noisecove", "platform": "MAC_OS", "identifier": identifier},
         }
     })
     log("已注册 Bundle ID：%s" % identifier)
@@ -230,7 +230,7 @@ def find_app(asc: ASC, bundle_id: str, app_id: str | None) -> dict:
         raise SystemExit(
             "App Store Connect 里还没有 %s 的 App 记录。\n"
             "App 记录无法通过 API 创建，请先在 https://appstoreconnect.apple.com/apps 新建 App：\n"
-            "  平台：macOS；名称：Stillnoise；Bundle ID：%s；SKU：stillnoise；主语言：English (U.S.)\n"
+            "  平台：macOS；名称：Noisecove；Bundle ID：%s；SKU：stillnoise；主语言：English (U.S.)\n"
             "建好后重新运行本脚本。" % (bundle_id, bundle_id)
         )
     return found[0]

@@ -1,234 +1,234 @@
 {
   "sourceLanguage": "en",
   "strings": {
-    "Delete Stillnoise data": {
+    "Delete Noisecove data": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Stillnoise data"
+            "value": "Delete Noisecove data"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "حذف بيانات Stillnoise"
+            "value": "حذف بيانات Noisecove"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina les dades de Stillnoise"
+            "value": "Elimina les dades de Noisecove"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Smazat data Stillnoise"
+            "value": "Smazat data Noisecove"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Slet Stillnoise-data"
+            "value": "Slet Noisecove-data"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-Daten löschen"
+            "value": "Noisecove-Daten löschen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Διαγραφή δεδομένων Stillnoise"
+            "value": "Διαγραφή δεδομένων Noisecove"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar los datos de Stillnoise"
+            "value": "Eliminar los datos de Noisecove"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poista Stillnoise-tiedot"
+            "value": "Poista Noisecove-tiedot"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer les données Stillnoise"
+            "value": "Supprimer les données Noisecove"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "מחיקת נתוני Stillnoise"
+            "value": "מחיקת נתוני Noisecove"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise डेटा हटाएँ"
+            "value": "Noisecove डेटा हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izbriši podatke Stillnoise"
+            "value": "Izbriši podatke Noisecove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-adatok törlése"
+            "value": "Noisecove-adatok törlése"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus data Stillnoise"
+            "value": "Hapus data Noisecove"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina i dati di Stillnoise"
+            "value": "Elimina i dati di Noisecove"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise のデータを削除"
+            "value": "Noisecove のデータを削除"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 데이터 삭제"
+            "value": "Noisecove 데이터 삭제"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Padam data Stillnoise"
+            "value": "Padam data Noisecove"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Slett Stillnoise-data"
+            "value": "Slett Noisecove-data"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-gegevens verwijderen"
+            "value": "Noisecove-gegevens verwijderen"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń dane Stillnoise"
+            "value": "Usuń dane Noisecove"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apagar os dados do Stillnoise"
+            "value": "Apagar os dados do Noisecove"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar os dados do Stillnoise"
+            "value": "Eliminar os dados do Noisecove"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Șterge datele Stillnoise"
+            "value": "Șterge datele Noisecove"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить данные Stillnoise"
+            "value": "Удалить данные Noisecove"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odstrániť údaje Stillnoise"
+            "value": "Odstrániť údaje Noisecove"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Radera Stillnoise-data"
+            "value": "Radera Noisecove-data"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ลบข้อมูล Stillnoise"
+            "value": "ลบข้อมูล Noisecove"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise verilerini sil"
+            "value": "Noisecove verilerini sil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Видалити дані Stillnoise"
+            "value": "Видалити дані Noisecove"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Xóa dữ liệu Stillnoise"
+            "value": "Xóa dữ liệu Noisecove"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "删除 Stillnoise 数据"
+            "value": "删除 Noisecove 数据"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "刪除 Stillnoise 資料"
+            "value": "刪除 Noisecove 資料"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar los datos de Stillnoise"
+            "value": "Eliminar los datos de Noisecove"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer les données Stillnoise"
+            "value": "Supprimer les données Noisecove"
           }
         },
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "刪除 Stillnoise 資料"
+            "value": "刪除 Noisecove 資料"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "刪除 Stillnoise 資料"
+            "value": "刪除 Noisecove 資料"
           }
         }
       }
@@ -465,698 +465,698 @@
         }
       }
     },
-    "Stillnoise app": {
+    "Noisecove app": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise app"
+            "value": "Noisecove app"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تطبيق Stillnoise"
+            "value": "تطبيق Noisecove"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicació Stillnoise"
+            "value": "Aplicació Noisecove"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikace Stillnoise"
+            "value": "Aplikace Noisecove"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-app"
+            "value": "Noisecove-app"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-App"
+            "value": "Noisecove-App"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Εφαρμογή Stillnoise"
+            "value": "Εφαρμογή Noisecove"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicación Stillnoise"
+            "value": "Aplicación Noisecove"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-sovellus"
+            "value": "Noisecove-sovellus"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application Stillnoise"
+            "value": "Application Noisecove"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "אפליקציית Stillnoise"
+            "value": "אפליקציית Noisecove"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise ऐप"
+            "value": "Noisecove ऐप"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacija Stillnoise"
+            "value": "Aplikacija Noisecove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise alkalmazás"
+            "value": "Noisecove alkalmazás"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikasi Stillnoise"
+            "value": "Aplikasi Noisecove"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "App Stillnoise"
+            "value": "App Noisecove"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise アプリ"
+            "value": "Noisecove アプリ"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 앱"
+            "value": "Noisecove 앱"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikasi Stillnoise"
+            "value": "Aplikasi Noisecove"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-app"
+            "value": "Noisecove-app"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-app"
+            "value": "Noisecove-app"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacja Stillnoise"
+            "value": "Aplikacja Noisecove"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "App Stillnoise"
+            "value": "App Noisecove"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "App Stillnoise"
+            "value": "App Noisecove"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicația Stillnoise"
+            "value": "Aplicația Noisecove"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Приложение Stillnoise"
+            "value": "Приложение Noisecove"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikácia Stillnoise"
+            "value": "Aplikácia Noisecove"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-app"
+            "value": "Noisecove-app"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "แอป Stillnoise"
+            "value": "แอป Noisecove"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise uygulaması"
+            "value": "Noisecove uygulaması"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Застосунок Stillnoise"
+            "value": "Застосунок Noisecove"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ứng dụng Stillnoise"
+            "value": "Ứng dụng Noisecove"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 应用"
+            "value": "Noisecove 应用"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 應用程式"
+            "value": "Noisecove 應用程式"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicación Stillnoise"
+            "value": "Aplicación Noisecove"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application Stillnoise"
+            "value": "Application Noisecove"
           }
         },
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 應用程式"
+            "value": "Noisecove 應用程式"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 應用程式"
+            "value": "Noisecove 應用程式"
           }
         }
       }
     },
-    "Stillnoise data": {
+    "Noisecove data": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise data"
+            "value": "Noisecove data"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "بيانات Stillnoise"
+            "value": "بيانات Noisecove"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dades de Stillnoise"
+            "value": "Dades de Noisecove"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data Stillnoise"
+            "value": "Data Noisecove"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-data"
+            "value": "Noisecove-data"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-Daten"
+            "value": "Noisecove-Daten"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Δεδομένα Stillnoise"
+            "value": "Δεδομένα Noisecove"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Datos de Stillnoise"
+            "value": "Datos de Noisecove"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-tiedot"
+            "value": "Noisecove-tiedot"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Données Stillnoise"
+            "value": "Données Noisecove"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "נתוני Stillnoise"
+            "value": "נתוני Noisecove"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise डेटा"
+            "value": "Noisecove डेटा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podaci Stillnoise"
+            "value": "Podaci Noisecove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-adatok"
+            "value": "Noisecove-adatok"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data Stillnoise"
+            "value": "Data Noisecove"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dati di Stillnoise"
+            "value": "Dati di Noisecove"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise のデータ"
+            "value": "Noisecove のデータ"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 데이터"
+            "value": "Noisecove 데이터"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data Stillnoise"
+            "value": "Data Noisecove"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-data"
+            "value": "Noisecove-data"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-gegevens"
+            "value": "Noisecove-gegevens"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dane Stillnoise"
+            "value": "Dane Noisecove"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dados do Stillnoise"
+            "value": "Dados do Noisecove"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dados do Stillnoise"
+            "value": "Dados do Noisecove"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Date Stillnoise"
+            "value": "Date Noisecove"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Данные Stillnoise"
+            "value": "Данные Noisecove"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Údaje Stillnoise"
+            "value": "Údaje Noisecove"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise-data"
+            "value": "Noisecove-data"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ข้อมูล Stillnoise"
+            "value": "ข้อมูล Noisecove"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise verileri"
+            "value": "Noisecove verileri"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Дані Stillnoise"
+            "value": "Дані Noisecove"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dữ liệu Stillnoise"
+            "value": "Dữ liệu Noisecove"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 数据"
+            "value": "Noisecove 数据"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 資料"
+            "value": "Noisecove 資料"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Datos de Stillnoise"
+            "value": "Datos de Noisecove"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Données Stillnoise"
+            "value": "Données Noisecove"
           }
         },
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 資料"
+            "value": "Noisecove 資料"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 資料"
+            "value": "Noisecove 資料"
           }
         }
       }
     },
-    "Stillnoise generates noise locally in real time. No audio is recorded, stored or sent anywhere.": {
+    "Noisecove generates noise locally in real time. No audio is recorded, stored or sent anywhere.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise generates noise locally in real time. No audio is recorded, stored or sent anywhere."
+            "value": "Noisecove generates noise locally in real time. No audio is recorded, stored or sent anywhere."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يُنشئ Stillnoise الضوضاء محليًا في الوقت الفعلي. لا يتم تسجيل أي صوت أو تخزينه أو إرساله إلى أي مكان."
+            "value": "يُنشئ Noisecove الضوضاء محليًا في الوقت الفعلي. لا يتم تسجيل أي صوت أو تخزينه أو إرساله إلى أي مكان."
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genera el soroll localment en temps real. No es registra, emmagatzema ni envia cap àudio a cap lloc."
+            "value": "Noisecove genera el soroll localment en temps real. No es registra, emmagatzema ni envia cap àudio a cap lloc."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise generuje šum lokálně v reálném čase. Žádný zvuk se nenahrává, neukládá ani nikam neodesílá."
+            "value": "Noisecove generuje šum lokálně v reálném čase. Žádný zvuk se nenahrává, neukládá ani nikam neodesílá."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genererer støj lokalt i realtid. Ingen lyd optages, gemmes eller sendes nogen steder."
+            "value": "Noisecove genererer støj lokalt i realtid. Ingen lyd optages, gemmes eller sendes nogen steder."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise erzeugt das Rauschen lokal in Echtzeit. Es wird kein Audio aufgenommen, gespeichert oder versendet."
+            "value": "Noisecove erzeugt das Rauschen lokal in Echtzeit. Es wird kein Audio aufgenommen, gespeichert oder versendet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Το Stillnoise παράγει τον θόρυβο τοπικά σε πραγματικό χρόνο. Δεν ηχογραφείται, αποθηκεύεται ή αποστέλλεται ήχος πουθενά."
+            "value": "Το Noisecove παράγει τον θόρυβο τοπικά σε πραγματικό χρόνο. Δεν ηχογραφείται, αποθηκεύεται ή αποστέλλεται ήχος πουθενά."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genera el ruido localmente en tiempo real. No se graba, almacena ni envía ningún audio a ninguna parte."
+            "value": "Noisecove genera el ruido localmente en tiempo real. No se graba, almacena ni envía ningún audio a ninguna parte."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise tuottaa kohinan paikallisesti reaaliajassa. Ääntä ei tallenneta, säilytetä eikä lähetetä minnekään."
+            "value": "Noisecove tuottaa kohinan paikallisesti reaaliajassa. Ääntä ei tallenneta, säilytetä eikä lähetetä minnekään."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise génère le bruit localement en temps réel. Aucun audio n'est enregistré, stocké ni envoyé."
+            "value": "Noisecove génère le bruit localement en temps réel. Aucun audio n'est enregistré, stocké ni envoyé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise מפיק את הרעש מקומית בזמן אמת. שום שמע לא מוקלט, נשמר או נשלח לשום מקום."
+            "value": "Noisecove מפיק את הרעש מקומית בזמן אמת. שום שמע לא מוקלט, נשמר או נשלח לשום מקום."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise शोर को स्थानीय रूप से रीयल-टाइम में बनाता है। कोई ऑडियो रिकॉर्ड, संग्रहीत या कहीं भेजा नहीं जाता।"
+            "value": "Noisecove शोर को स्थानीय रूप से रीयल-टाइम में बनाता है। कोई ऑडियो रिकॉर्ड, संग्रहीत या कहीं भेजा नहीं जाता।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise generira šum lokalno u stvarnom vremenu. Nikakav zvuk se ne snima, ne pohranjuje niti se kamo šalje."
+            "value": "Noisecove generira šum lokalno u stvarnom vremenu. Nikakav zvuk se ne snima, ne pohranjuje niti se kamo šalje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A Stillnoise valós időben, helyben állítja elő a zajt. Semmilyen hang nem kerül rögzítésre, tárolásra vagy elküldésre."
+            "value": "A Noisecove valós időben, helyben állítja elő a zajt. Semmilyen hang nem kerül rögzítésre, tárolásra vagy elküldésre."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise menghasilkan derau secara lokal dan real-time. Tidak ada audio yang direkam, disimpan, atau dikirim ke mana pun."
+            "value": "Noisecove menghasilkan derau secara lokal dan real-time. Tidak ada audio yang direkam, disimpan, atau dikirim ke mana pun."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genera il rumore localmente in tempo reale. Nessun audio viene registrato, archiviato o inviato."
+            "value": "Noisecove genera il rumore localmente in tempo reale. Nessun audio viene registrato, archiviato o inviato."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise はノイズを端末内でリアルタイムに生成します。音声の録音・保存・送信は一切行いません。"
+            "value": "Noisecove はノイズを端末内でリアルタイムに生成します。音声の録音・保存・送信は一切行いません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise는 노이즈를 기기에서 실시간으로 생성합니다. 오디오를 녹음하거나 저장하거나 전송하지 않습니다."
+            "value": "Noisecove는 노이즈를 기기에서 실시간으로 생성합니다. 오디오를 녹음하거나 저장하거나 전송하지 않습니다."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise menjana bunyi secara setempat dan masa nyata. Tiada audio dirakam, disimpan atau dihantar ke mana-mana."
+            "value": "Noisecove menjana bunyi secara setempat dan masa nyata. Tiada audio dirakam, disimpan atau dihantar ke mana-mana."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genererer støy lokalt i sanntid. Ingen lyd tas opp, lagres eller sendes noe sted."
+            "value": "Noisecove genererer støy lokalt i sanntid. Ingen lyd tas opp, lagres eller sendes noe sted."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genereert de ruis lokaal in realtime. Er wordt geen audio opgenomen, opgeslagen of verzonden."
+            "value": "Noisecove genereert de ruis lokaal in realtime. Er wordt geen audio opgenomen, opgeslagen of verzonden."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise generuje szum lokalnie w czasie rzeczywistym. Żaden dźwięk nie jest nagrywany, zapisywany ani nigdzie wysyłany."
+            "value": "Noisecove generuje szum lokalnie w czasie rzeczywistym. Żaden dźwięk nie jest nagrywany, zapisywany ani nigdzie wysyłany."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Stillnoise gera o ruído localmente em tempo real. Nenhum áudio é gravado, armazenado ou enviado."
+            "value": "O Noisecove gera o ruído localmente em tempo real. Nenhum áudio é gravado, armazenado ou enviado."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Stillnoise gera o ruído localmente em tempo real. Nenhum áudio é gravado, armazenado ou enviado."
+            "value": "O Noisecove gera o ruído localmente em tempo real. Nenhum áudio é gravado, armazenado ou enviado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise generează zgomotul local, în timp real. Niciun sunet nu este înregistrat, stocat sau trimis."
+            "value": "Noisecove generează zgomotul local, în timp real. Niciun sunet nu este înregistrat, stocat sau trimis."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise создаёт шум локально в реальном времени. Звук не записывается, не сохраняется и никуда не отправляется."
+            "value": "Noisecove создаёт шум локально в реальном времени. Звук не записывается, не сохраняется и никуда не отправляется."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise generuje šum lokálne v reálnom čase. Žiadny zvuk sa nenahráva, neukladá ani nikam neodosiela."
+            "value": "Noisecove generuje šum lokálne v reálnom čase. Žiadny zvuk sa nenahráva, neukladá ani nikam neodosiela."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genererar bruset lokalt i realtid. Inget ljud spelas in, lagras eller skickas någonstans."
+            "value": "Noisecove genererar bruset lokalt i realtid. Inget ljud spelas in, lagras eller skickas någonstans."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise สร้างเสียงรบกวนแบบเรียลไทม์บนอุปกรณ์ ไม่มีการบันทึก จัดเก็บ หรือส่งเสียงใด ๆ ออกไป"
+            "value": "Noisecove สร้างเสียงรบกวนแบบเรียลไทม์บนอุปกรณ์ ไม่มีการบันทึก จัดเก็บ หรือส่งเสียงใด ๆ ออกไป"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise, gürültüyü cihazda gerçek zamanlı olarak üretir. Hiçbir ses kaydedilmez, saklanmaz veya gönderilmez."
+            "value": "Noisecove, gürültüyü cihazda gerçek zamanlı olarak üretir. Hiçbir ses kaydedilmez, saklanmaz veya gönderilmez."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise створює шум локально в реальному часі. Звук не записується, не зберігається й нікуди не надсилається."
+            "value": "Noisecove створює шум локально в реальному часі. Звук не записується, не зберігається й нікуди не надсилається."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise tạo tiếng ồn cục bộ theo thời gian thực. Không có âm thanh nào được ghi âm, lưu trữ hay gửi đi."
+            "value": "Noisecove tạo tiếng ồn cục bộ theo thời gian thực. Không có âm thanh nào được ghi âm, lưu trữ hay gửi đi."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 在本机实时生成噪声，不会录制、存储或发送任何音频。"
+            "value": "Noisecove 在本机实时生成噪声，不会录制、存储或发送任何音频。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 在本機即時產生噪聲，不會錄製、儲存或傳送任何音訊。"
+            "value": "Noisecove 在本機即時產生噪聲，不會錄製、儲存或傳送任何音訊。"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise genera el ruido localmente en tiempo real. No se graba, almacena ni envía ningún audio a ninguna parte."
+            "value": "Noisecove genera el ruido localmente en tiempo real. No se graba, almacena ni envía ningún audio a ninguna parte."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise génère le bruit localement en temps réel. Aucun audio n'est enregistré, stocké ni envoyé."
+            "value": "Noisecove génère le bruit localement en temps réel. Aucun audio n'est enregistré, stocké ni envoyé."
           }
         },
         "zh-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 在本機即時產生噪聲，不會錄製、儲存或傳送任何音訊。"
+            "value": "Noisecove 在本機即時產生噪聲，不會錄製、儲存或傳送任何音訊。"
           }
         },
         "zh-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stillnoise 在本機即時產生噪聲，不會錄製、儲存或傳送任何音訊。"
+            "value": "Noisecove 在本機即時產生噪聲，不會錄製、儲存或傳送任何音訊。"
           }
         }
       }

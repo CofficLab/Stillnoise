@@ -10,7 +10,7 @@ import SwiftUI
 import LumiLoggingKit
 import os
 
-/// 白噪音播放插件（Stillnoise 宿主专用）。
+/// 白噪音播放插件（Noisecove 宿主专用）。
 ///
 /// 独立 App 只有一个主视图，因此不走 ActivityBar 入口：启动即把
 /// `WhiteNoiseView` 装进主内容区，并收起入口栏 / 内容头 / 侧栏等区域，

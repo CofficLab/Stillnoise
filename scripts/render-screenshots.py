@@ -159,7 +159,7 @@ def frame_hero(t) -> str:
     return """
 <div class="frame hero">
   <img class="icon" src="icon.png">
-  <h1>Stillnoise</h1>
+  <h1>Noisecove</h1>
   <p class="sub">%s</p>
   <div class="pills"><span class="pill">%s</span><span class="pill">%s</span><span class="pill">%s</span></div>
 </div>""" % (t("Real-time generated white, pink and brown noise for focus and sleep."),
@@ -184,7 +184,7 @@ def frame_synthesis(t) -> str:
     return """
 <div class="frame">
   <div class="copy">
-    <div class="kicker">Stillnoise</div>
+    <div class="kicker">Noisecove</div>
     <h1>%s</h1>
     <p class="sub">%s</p>
   </div>
@@ -213,7 +213,7 @@ def frame_mixer(t) -> str:
     return """
 <div class="frame">
   <div class="copy">
-    <div class="kicker">Stillnoise</div>
+    <div class="kicker">Noisecove</div>
     <h1>%s</h1>
     <p class="sub">%s</p>
   </div>
@@ -231,7 +231,7 @@ def frame_timer(t) -> str:
     return """
 <div class="frame">
   <div class="copy">
-    <div class="kicker">Stillnoise</div>
+    <div class="kicker">Noisecove</div>
     <h1>%s</h1>
     <p class="sub">%s</p>
   </div>
@@ -252,7 +252,7 @@ def frame_music(t) -> str:
     return """
 <div class="frame">
   <div class="copy">
-    <div class="kicker">Stillnoise</div>
+    <div class="kicker">Noisecove</div>
     <h1>%s</h1>
     <p class="sub">%s</p>
   </div>
