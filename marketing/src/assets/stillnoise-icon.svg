@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A4FC4"/>
+      <stop offset="55%" stop-color="#2A2D7A"/>
+      <stop offset="100%" stop-color="#15173F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#8E93FF" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#5B60D8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5B60D8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="squircle">
+      <rect x="0" y="0" width="1024" height="1024" rx="229" ry="229"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect width="1024" height="1024" fill="url(#bg)"/>
+    <rect width="1024" height="1024" fill="url(#glow)"/>
+
+    <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
+      <circle cx="512" cy="512" r="316" stroke-width="30" stroke-opacity="0.28"/>
+      <circle cx="512" cy="512" r="212" stroke-width="30" stroke-opacity="0.52"/>
+      <circle cx="512" cy="512" r="112" stroke-width="30" stroke-opacity="0.86"/>
+    </g>
+    <circle cx="512" cy="512" r="46" fill="#FFFFFF"/>
+
+    <rect width="1024" height="1024" fill="url(#sheen)"/>
+  </g>
+</svg>

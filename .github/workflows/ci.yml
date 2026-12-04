@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 验证插件包单元测试
+        working-directory: Packages/PluginWhiteNoise
+        run: swift test
+
+      - name: 验证本地化覆盖
+        run: python3 scripts/check-localizations.py
